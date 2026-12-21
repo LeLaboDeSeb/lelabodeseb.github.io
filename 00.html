@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>00 · Avant de commencer · Le Labo de Seb</title>
+<meta name="description" content="La carte, l&#x27;ordinateur, et comment un programme passe de l&#x27;un à l&#x27;autre.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#15212d">
+<link rel="icon" href="/site/icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/site/style.css">
+</head>
+<body class="fiche libre">
+<header class="entete">
+  <a class="marque" href="/">Le Labo de Seb</a>
+  <div class="numero">00</div>
+  <div class="titres">
+    <h1>Avant de commencer</h1>
+    <p class="chapo">La carte, l’ordinateur, et comment un programme passe de l’un à l’autre.</p>
+    <ul class="reperes"><li>Une fois pour toutes</li><li>20 minutes</li><li>À lire avant les autres fiches</li></ul>
+  </div>
+</header>
+<main>
+<section class="depuis" data-fiche="00" aria-live="polite">
+  <h2>Depuis l’impression</h2>
+  <div class="contenu"><p>Je regarde s’il y a du nouveau…</p></div>
+</section>
+<section class="programme"><h2>Tous les programmes</h2>
+  <p>La même chose que la clé USB, dans sa dernière version : un dossier par fiche, à ouvrir dans Arduino IDE.</p>
+  <p class="boutons"><a class="bouton" href="https://github.com/lelabodeseb/lelabodeseb.github.io/archive/refs/heads/main.zip">Tout télécharger</a> <a class="discret" href="https://github.com/lelabodeseb/lelabodeseb.github.io">Voir sur GitHub</a></p></section>
+  <section class="deux">
+    <div>
+      <h2>Comment ça marche</h2>
+<svg viewBox="0 0 560 132" role="img" aria-label="L'ordinateur envoie le programme à la carte par le câble USB-C, puis la carte tourne seule sur un chargeur.">
+<g font-family="Avenir Next, sans-serif">
+  <rect x="24" y="14" width="148" height="88" rx="6" fill="#15212d"/>
+  <rect x="32" y="22" width="132" height="72" rx="2" fill="#f5f2ea"/>
+  <rect x="44" y="34" width="34" height="42" rx="3" fill="#fff" stroke="#9aa0a6" stroke-width="1.4"/>
+  <path d="M68 34 v10 h10" fill="none" stroke="#9aa0a6" stroke-width="1.4"/>
+  <text x="61" y="64" font-family="Menlo, monospace" font-size="9" font-weight="700" fill="#e8611a" text-anchor="middle">.ino</text>
+  <text x="86" y="50" font-size="10.5" font-weight="700" fill="#15212d">Arduino IDE</text>
+  <text x="86" y="64" font-size="10.5" fill="#4a545e">le programme</text>
+  <path d="M8 104 H188 L196 116 H0 Z" fill="#3b4652"/>
+  <path d="M206 58 H290" stroke="#15212d" stroke-width="2.4"/>
+  <path d="M282 51 L292 58 L282 65" fill="none" stroke="#15212d" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="248" y="46" font-size="11" font-weight="700" fill="#15212d" text-anchor="middle">câble USB-C</text>
+  <text x="248" y="78" font-size="11.5" fill="#4a545e" text-anchor="middle">« Téléverser »</text>
+  <rect x="302" y="32" width="112" height="52" rx="5" fill="#1c2530"/>
+  <rect x="294" y="50" width="12" height="16" rx="3" fill="#b7bbc1"/>
+  <rect x="360" y="40" width="44" height="36" rx="2" fill="#cfd2d6"/>
+  <g fill="#caa24a">
+    <rect x="314" y="34" width="4" height="4"/><rect x="324" y="34" width="4" height="4"/><rect x="334" y="34" width="4" height="4"/><rect x="344" y="34" width="4" height="4"/>
+    <rect x="314" y="78" width="4" height="4"/><rect x="324" y="78" width="4" height="4"/><rect x="334" y="78" width="4" height="4"/><rect x="344" y="78" width="4" height="4"/>
+  </g>
+  <text x="358" y="104" font-size="11.5" fill="#4a545e" text-anchor="middle">la carte garde le programme</text>
+  <path d="M424 58 H466" stroke="#15212d" stroke-width="2.4" stroke-dasharray="5 4"/>
+  <path d="M458 51 L468 58 L458 65" fill="none" stroke="#15212d" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="446" y="46" font-size="11" font-weight="700" fill="#15212d" text-anchor="middle">puis</text>
+  <rect x="478" y="30" width="46" height="56" rx="8" fill="#fff" stroke="#9aa0a6" stroke-width="1.6"/>
+  <rect x="490" y="20" width="5" height="12" rx="1" fill="#9aa0a6"/><rect x="507" y="20" width="5" height="12" rx="1" fill="#9aa0a6"/>
+  <text x="501" y="62" font-size="10" font-weight="700" fill="#15212d" text-anchor="middle">USB</text>
+  <text x="501" y="104" font-size="11.5" fill="#4a545e" text-anchor="middle">elle tourne seule</text>
+</g>
+</svg>
+      <p class="explique">Écrit dans <b>Arduino IDE</b>, le programme part dans la carte par le câble USB. Elle le garde, même éteinte, et le fait tourner seule sur un chargeur.</p>
+    </div>
+    <div>
+      <h2>Dans la boîte</h2>
+      <ul class="cocher">
+        <li><span>La carte <b>ESP32</b>, <span class="nowrap">Wi-Fi</span> et Bluetooth</span></li>
+        <li><span>L’<b>écran 16×2</b> et ses 4 câbles</span></li>
+        <li><span>Le capteur <b>DHT22</b>, température et humidité</span></li>
+        <li><span>Le <b>détecteur de mouvement</b></span></li>
+        <li><span>Le <b>ruban de 60 LED</b> et son petit câble</span></li>
+        <li><span>Des <b>plaques d’essai</b> et des câbles</span></li>
+        <li><span>La <b>clé USB</b> : programmes et fiches en PDF</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="deux">
+    <div>
+      <h2>Installer une fois pour toutes</h2>
+      <ol class="etapes">
+        <li><span>Télécharge <b>Arduino IDE</b> sur <a href="https://www.arduino.cc/en/software">arduino.cc</a>, gratuit. En anglais ? <b>File</b>, <b>Preferences</b>, <b>Language</b> : Français.</span></li>
+        <li><span>Dans le <b>gestionnaire de cartes</b> (l’icône de carte, à gauche), cherche « esp32 » et installe <b>esp32</b> d’Espressif Systems.</span></li>
+        <li><span>Dans le <b>gestionnaire de bibliothèques</b> (l’icône de livres), installe <b>LiquidCrystal I2C</b> (Frank de Brabander), <b>DHT sensor library</b> (Adafruit), <b>ArduinoJson</b> et <b>Adafruit NeoPixel</b>, avec ce qu’il propose en plus.</span></li>
+        <li><span>Branche la carte avec un câble <span class="nowrap">USB-C</span> <b>qui transporte les données</b>. Pas de port dans <b>Outils</b> ? Pilote <b>CP210x</b> (<a href="https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers">silabs.com</a>).</span></li>
+      </ol>
+    </div>
+    <div>
+      <h2>Les programmes</h2>
+      <div class="notes" style="border-top:0;padding-top:0">
+        <p><b>Sur la clé USB,</b> un dossier par fiche. Copie le dossier <b>Le Labo de Seb</b> en entier sur l’ordinateur.</p>
+        <p><b>En haut de chaque programme,</b> les lignes « À remplir » : le <span class="nowrap">Wi-Fi</span>, parfois un nom de sujet. Le reste est commenté en français.</p>
+      </div>
+      
+    </div>
+  </section>
+
+  <section class="deux">
+    <div>
+      <h2>Téléverser un programme</h2>
+      <ol class="etapes">
+        <li><span><b>Fichier</b>, <b>Ouvrir</b> : choisis le fichier <span class="mono">.ino</span> de la fiche.</span></li>
+        <li><span><b>Outils</b>, <b>Carte</b> : <b>ESP32 Dev Module</b>. <b>Outils</b>, <b>Port</b> : celui qui apparaît quand la carte est branchée.</span></li>
+        <li><span>Remplis les lignes « À remplir », puis clique sur <b>Téléverser</b> (la flèche →).</span></li>
+        <li><span>« Connecting… » qui dure : garde <b>BOOT</b> enfoncé pendant ce temps.</span></li>
+        <li><span>« Téléversement terminé » : la carte redémarre et lance le programme.</span></li>
+      </ol>
+    </div>
+    <div>
+      <h2>Les règles d’or</h2>
+      <ul class="regles">
+        <li>On câble <b>carte débranchée</b>, montage d’avant retiré.</li>
+        <li><b>Une broche, un câble</b>, et le 5 V seulement sur <b>VIN</b>.</li>
+        <li>Les <b>noms sur les pièces</b> comptent, pas la couleur des câbles (sauf les fils du ruban).</li>
+        <li>Le ruban se <b>déroule</b> avant d’être allumé.</li>
+        <li>La carte ne voit que le <span class="nowrap">Wi-Fi</span> <b>2,4 GHz</b>.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Les fiches</h2>
+    <div class="sommaire-deux">
+      <table class="sommaire">
+        <tr><td class="n">01</td><td><a href="/01">La station de bureau</a></td><td class="p">écran, capteur</td></tr>
+        <tr><td class="n">02</td><td><a href="/02">Le bouton « À table ! »</a></td><td class="p">carte seule</td></tr>
+        <tr><td class="n">03</td><td><a href="/03">La boîte à messages</a></td><td class="p">écran</td></tr>
+        <tr><td class="n">04</td><td><a href="/04">Un, deux, trois… soleil !</a></td><td class="p">écran, détecteur</td></tr>
+        <tr><td class="n">05</td><td><a href="/05">La guirlande</a></td><td class="p">ruban</td></tr>
+      </table>
+      <table class="sommaire">
+        <tr><td class="n">06</td><td><a href="/06">L’alerte fenêtre oubliée</a></td><td class="p">écran, capteur</td></tr>
+        <tr><td class="n">07</td><td><a href="/07">Les avions d’Anse</a></td><td class="p">écran</td></tr>
+        <tr><td class="n">08</td><td><a href="/08">La lumière de passage</a></td><td class="p">détecteur, ruban</td></tr>
+        <tr><td class="n">09</td><td><a href="/09">L’horloge de 60 LED</a></td><td class="p">ruban</td></tr>
+        <tr><td class="n">10</td><td><a href="/10">Et après ?</a></td><td class="p">des pistes</td></tr>
+      </table>
+    </div>
+  </section>
+
+<section><h2>Liens utiles</h2><ul class="liens"><li><a href="https://www.arduino.cc/en/software">Arduino IDE</a> <span>le logiciel, gratuit</span></li><li><a href="https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers">Pilote CP210x</a> <span>si la carte n’apparaît pas</span></li></ul></section>
+<nav class="suite" aria-label="Fiches voisines"><span></span><a href="/01">Fiche 01 →</a></nav>
+</main>
+<footer class="pied">
+  <p><a href="/">Toutes les fiches</a><a href="https://github.com/lelabodeseb/lelabodeseb.github.io">Le dépôt sur GitHub</a><a href="https://github.com/lelabodeseb/lelabodeseb.github.io/archive/refs/heads/main.zip">Tout télécharger</a></p>
+  <p>Le Labo de Seb · Noël 2026</p>
+</footer>
+<script src="/site/page.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>08 · La lumière de passage · Le Labo de Seb</title>
+<meta name="description" content="Quelqu&#x27;un passe dans le couloir la nuit ? La guirlande s&#x27;allume doucement.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#15212d">
+<link rel="icon" href="/site/icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/site/style.css">
+</head>
+<body class="fiche">
+<header class="entete">
+  <a class="marque" href="/">Le Labo de Seb</a>
+  <div class="numero">08</div>
+  <div class="titres">
+    <h1>La lumière de passage</h1>
+    <p class="chapo">Quelqu’un passe dans le couloir la nuit ? La guirlande s’allume doucement.</p>
+    <ul class="reperes"><li>Intermédiaire</li><li>45 minutes</li><li>Sans <span class="nowrap">Wi-Fi</span></li><li>Fiches 04 et 05 réunies</li></ul>
+  </div>
+</header>
+<main>
+<section class="depuis" data-fiche="08" aria-live="polite">
+  <h2>Depuis l’impression</h2>
+  <div class="contenu"><p>Je regarde s’il y a du nouveau…</p></div>
+</section>
+<section class="programme" data-code="/programmes/08-lumiere-de-passage/08-lumiere-de-passage.ino">
+  <h2>Le programme</h2>
+  <p><span class="nowrap">Télécharge-le</span> et <span class="nowrap">ouvre-le</span> dans Arduino IDE, ou <span class="nowrap">copie-le</span> dans un nouveau croquis. Rien à remplir.</p>
+  <p class="boutons"><a class="bouton" href="/programmes/08-lumiere-de-passage/08-lumiere-de-passage.ino" download="08-lumiere-de-passage.ino">Télécharger</a>
+    <button type="button" class="bouton second" data-copie="code">Copier</button>
+    <a class="discret" href="https://github.com/lelabodeseb/lelabodeseb.github.io/blob/main/programmes/08-lumiere-de-passage/08-lumiere-de-passage.ino">Voir sur GitHub</a></p>
+  <details><summary><span class="mono">08-lumiere-de-passage.ino</span></summary><pre tabindex="0"><code>Chargement…</code></pre></details>
+</section>
+<section>
+  <h2>Le montage</h2>
+  <div class="montage">
+    <div class="dessin"><svg viewBox="0 0 600 536" role="img" aria-label="Schéma vu de dessus : le ruban de LED en haut, la plaque d'essai à gauche, la carte ESP32 au milieu, le détecteur de mouvement en bas, reliés par six câbles numérotés.">
+<g font-family="Menlo, monospace">
+<path d="M80 275 H18" stroke="#a7acb2" stroke-width="11" stroke-linecap="round" fill="none"/>
+<text x="36" y="262" font-family="Avenir Next, sans-serif" font-size="13.5" fill="#4a545e">USB</text>
+<rect x="96" y="200" width="430" height="150" rx="8" fill="#1c2530"/>
+<rect x="78" y="253" width="28" height="44" rx="7" fill="#b7bbc1"/>
+<rect x="84" y="264" width="12" height="22" rx="4" fill="#7f858c"/>
+<rect x="106" y="226" width="16" height="16" rx="3" fill="#d5d8dc"/>
+<circle cx="114" cy="234" r="4" fill="#9aa0a6"/>
+<text x="114" y="255" font-size="9.5" fill="#dfe5ea" text-anchor="middle">EN</text>
+<rect x="106" y="308" width="16" height="16" rx="3" fill="#d5d8dc"/>
+<circle cx="114" cy="316" r="4" fill="#9aa0a6"/>
+<text x="114" y="302" font-size="9.5" fill="#dfe5ea" text-anchor="middle">BOOT</text>
+<rect x="146" y="259" width="32" height="32" rx="2" fill="#2e3742"/>
+<rect x="204" y="271" width="9" height="6" rx="1" fill="#e03131"/>
+<rect x="312" y="248" width="154" height="54" rx="3" fill="#cfd2d6" stroke="#a9aeb4" stroke-width="1.2"/>
+<text x="389" y="280" font-size="13" font-weight="700" fill="#3b434c" text-anchor="middle">ESP32</text>
+<path d="M474 296 V256 H482 V292 H490 V256 H498 V292 H506 V256 H514 V296" stroke="#caa24a" stroke-width="2.4" fill="none"/>
+<rect x="133" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="138" cy="212" r="2" fill="#6b5420"/>
+<circle cx="138" cy="212" r="8.6" fill="none" stroke="#fff" stroke-width="1.8"/>
+<text transform="translate(138 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="13.5" font-weight="700" fill="#fff">VIN</text>
+<rect x="155" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="160" cy="212" r="2" fill="#6b5420"/>
+<circle cx="160" cy="212" r="8.6" fill="none" stroke="#fff" stroke-width="1.8"/>
+<text transform="translate(160 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="13.5" font-weight="700" fill="#fff">GND</text>
+<rect x="177" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="182" cy="212" r="2" fill="#6b5420"/>
+<circle cx="182" cy="212" r="8.6" fill="none" stroke="#fff" stroke-width="1.8"/>
+<text transform="translate(182 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="13.5" font-weight="700" fill="#fff">D13</text>
+<rect x="199" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="204" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(204 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D12</text>
+<rect x="221" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="226" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(226 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D14</text>
+<rect x="243" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="248" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(248 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D27</text>
+<rect x="265" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="270" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(270 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D26</text>
+<rect x="287" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="292" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(292 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D25</text>
+<rect x="309" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="314" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(314 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D33</text>
+<rect x="331" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="336" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(336 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D32</text>
+<rect x="353" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="358" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(358 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D35</text>
+<rect x="375" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="380" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(380 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D34</text>
+<rect x="397" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="402" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(402 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">VN</text>
+<rect x="419" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="424" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(424 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">VP</text>
+<rect x="441" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="446" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(446 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">EN</text>
+<rect x="133" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="138" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(138 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">3V3</text>
+<rect x="155" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="160" cy="338" r="2" fill="#6b5420"/>
+<circle cx="160" cy="338" r="8.6" fill="none" stroke="#fff" stroke-width="1.8"/>
+<text transform="translate(160 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="13.5" font-weight="700" fill="#fff">GND</text>
+<rect x="177" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="182" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(182 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">D15</text>
+<rect x="199" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="204" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(204 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">D2</text>
+<rect x="221" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="226" cy="338" r="2" fill="#6b5420"/>
+<circle cx="226" cy="338" r="8.6" fill="none" stroke="#fff" stroke-width="1.8"/>
+<text transform="translate(226 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="13.5" font-weight="700" fill="#fff">D4</text>
+<rect x="243" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="248" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(248 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">RX2</text>
+<rect x="265" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="270" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(270 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">TX2</text>
+<rect x="287" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="292" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(292 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">D5</text>
+<rect x="309" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="314" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(314 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">D18</text>
+<rect x="331" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="336" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(336 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">D19</text>
+<rect x="353" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="358" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(358 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">D21</text>
+<rect x="375" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="380" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(380 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">RX0</text>
+<rect x="397" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="402" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(402 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">TX0</text>
+<rect x="419" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="424" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(424 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">D22</text>
+<rect x="441" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="446" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(446 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">D23</text>
+<rect x="140" y="22" width="454" height="34" rx="3" fill="#f6f6f3" stroke="#c9c9c2" stroke-width="1.2"/>
+<circle cx="184" cy="39" r="13" fill="#ff4d4d" opacity="0.28"/>
+<rect x="177" y="32" width="14" height="14" rx="2" fill="#fff" stroke="#b9b9b2" stroke-width="1"/>
+<circle cx="184" cy="39" r="4.5" fill="#ff4d4d"/>
+<path d="M195 51 l5 0 l-2 -2 m2 2 l-2 2" stroke="#9a9a92" stroke-width="1" fill="none"/>
+<circle cx="210" cy="39" r="13" fill="#ff9f1c" opacity="0.28"/>
+<rect x="203" y="32" width="14" height="14" rx="2" fill="#fff" stroke="#b9b9b2" stroke-width="1"/>
+<circle cx="210" cy="39" r="4.5" fill="#ff9f1c"/>
+<path d="M221 51 l5 0 l-2 -2 m2 2 l-2 2" stroke="#9a9a92" stroke-width="1" fill="none"/>
+<circle cx="236" cy="39" r="13" fill="#ffd60a" opacity="0.28"/>
+<rect x="229" y="32" width="14" height="14" rx="2" fill="#fff" stroke="#b9b9b2" stroke-width="1"/>
+<circle cx="236" cy="39" r="4.5" fill="#ffd60a"/>
+<path d="M247 51 l5 0 l-2 -2 m2 2 l-2 2" stroke="#9a9a92" stroke-width="1" fill="none"/>
+<circle cx="262" cy="39" r="13" fill="#52d273" opacity="0.28"/>
+<rect x="255" y="32" width="14" height="14" rx="2" fill="#fff" stroke="#b9b9b2" stroke-width="1"/>
+<circle cx="262" cy="39" r="4.5" fill="#52d273"/>
+<path d="M273 51 l5 0 l-2 -2 m2 2 l-2 2" stroke="#9a9a92" stroke-width="1" fill="none"/>
+<circle cx="288" cy="39" r="13" fill="#2ec4b6" opacity="0.28"/>
+<rect x="281" y="32" width="14" height="14" rx="2" fill="#fff" stroke="#b9b9b2" stroke-width="1"/>
+<circle cx="288" cy="39" r="4.5" fill="#2ec4b6"/>
+<path d="M299 51 l5 0 l-2 -2 m2 2 l-2 2" stroke="#9a9a92" stroke-width="1" fill="none"/>
+<circle cx="314" cy="39" r="13" fill="#4d96ff" opacity="0.28"/>
+<rect x="307" y="32" width="14" height="14" rx="2" fill="#fff" stroke="#b9b9b2" stroke-width="1"/>
+<circle cx="314" cy="39" r="4.5" fill="#4d96ff"/>
+<path d="M325 51 l5 0 l-2 -2 m2 2 l-2 2" stroke="#9a9a92" stroke-width="1" fill="none"/>
+<circle cx="340" cy="39" r="13" fill="#9b5de5" opacity="0.28"/>
+<rect x="333" y="32" width="14" height="14" rx="2" fill="#fff" stroke="#b9b9b2" stroke-width="1"/>
+<circle cx="340" cy="39" r="4.5" fill="#9b5de5"/>
+<path d="M351 51 l5 0 l-2 -2 m2 2 l-2 2" stroke="#9a9a92" stroke-width="1" fill="none"/>
+<circle cx="366" cy="39" r="13" fill="#f15bb5" opacity="0.28"/>
+<rect x="359" y="32" width="14" height="14" rx="2" fill="#fff" stroke="#b9b9b2" stroke-width="1"/>
+<circle cx="366" cy="39" r="4.5" fill="#f15bb5"/>
+<path d="M377 51 l5 0 l-2 -2 m2 2 l-2 2" stroke="#9a9a92" stroke-width="1" fill="none"/>
+<circle cx="392" cy="39" r="13" fill="#ff4d4d" opacity="0.28"/>
+<rect x="385" y="32" width="14" height="14" rx="2" fill="#fff" stroke="#b9b9b2" stroke-width="1"/>
+<circle cx="392" cy="39" r="4.5" fill="#ff4d4d"/>
+<path d="M403 51 l5 0 l-2 -2 m2 2 l-2 2" stroke="#9a9a92" stroke-width="1" fill="none"/>
+<circle cx="418" cy="39" r="13" fill="#ff9f1c" opacity="0.28"/>
+<rect x="411" y="32" width="14" height="14" rx="2" fill="#fff" stroke="#b9b9b2" stroke-width="1"/>
+<circle cx="418" cy="39" r="4.5" fill="#ff9f1c"/>
+<path d="M429 51 l5 0 l-2 -2 m2 2 l-2 2" stroke="#9a9a92" stroke-width="1" fill="none"/>
+<circle cx="444" cy="39" r="13" fill="#ffd60a" opacity="0.28"/>
+<rect x="437" y="32" width="14" height="14" rx="2" fill="#fff" stroke="#b9b9b2" stroke-width="1"/>
+<circle cx="444" cy="39" r="4.5" fill="#ffd60a"/>
+<path d="M455 51 l5 0 l-2 -2 m2 2 l-2 2" stroke="#9a9a92" stroke-width="1" fill="none"/>
+<circle cx="470" cy="39" r="13" fill="#52d273" opacity="0.28"/>
+<rect x="463" y="32" width="14" height="14" rx="2" fill="#fff" stroke="#b9b9b2" stroke-width="1"/>
+<circle cx="470" cy="39" r="4.5" fill="#52d273"/>
+<path d="M481 51 l5 0 l-2 -2 m2 2 l-2 2" stroke="#9a9a92" stroke-width="1" fill="none"/>
+<circle cx="496" cy="39" r="13" fill="#2ec4b6" opacity="0.28"/>
+<rect x="489" y="32" width="14" height="14" rx="2" fill="#fff" stroke="#b9b9b2" stroke-width="1"/>
+<circle cx="496" cy="39" r="4.5" fill="#2ec4b6"/>
+<path d="M507 51 l5 0 l-2 -2 m2 2 l-2 2" stroke="#9a9a92" stroke-width="1" fill="none"/>
+<circle cx="522" cy="39" r="13" fill="#4d96ff" opacity="0.28"/>
+<rect x="515" y="32" width="14" height="14" rx="2" fill="#fff" stroke="#b9b9b2" stroke-width="1"/>
+<circle cx="522" cy="39" r="4.5" fill="#4d96ff"/>
+<path d="M533 51 l5 0 l-2 -2 m2 2 l-2 2" stroke="#9a9a92" stroke-width="1" fill="none"/>
+<circle cx="548" cy="39" r="13" fill="#9b5de5" opacity="0.28"/>
+<rect x="541" y="32" width="14" height="14" rx="2" fill="#fff" stroke="#b9b9b2" stroke-width="1"/>
+<circle cx="548" cy="39" r="4.5" fill="#9b5de5"/>
+<path d="M559 51 l5 0 l-2 -2 m2 2 l-2 2" stroke="#9a9a92" stroke-width="1" fill="none"/>
+<circle cx="574" cy="39" r="13" fill="#f15bb5" opacity="0.28"/>
+<rect x="567" y="32" width="14" height="14" rx="2" fill="#fff" stroke="#b9b9b2" stroke-width="1"/>
+<circle cx="574" cy="39" r="4.5" fill="#f15bb5"/>
+<path d="M585 51 l5 0 l-2 -2 m2 2 l-2 2" stroke="#9a9a92" stroke-width="1" fill="none"/>
+<text x="162" y="31" font-size="8.4" font-weight="700" fill="#4d4d47" text-anchor="middle">+5V</text>
+<text x="162" y="40" font-size="8.4" font-weight="700" fill="#4d4d47" text-anchor="middle">DIN</text>
+<text x="162" y="49" font-size="8.4" font-weight="700" fill="#4d4d47" text-anchor="middle">GND</text>
+<rect x="118" y="27" width="22" height="24" rx="2.5" fill="#22272d"/>
+<rect x="16" y="80" width="160" height="108" rx="4" fill="#f4f1ea" stroke="#cfc8b8" stroke-width="1.2"/>
+<path d="M22 86 H170" stroke="#e03131" stroke-width="2"/>
+<path d="M22 116 H170" stroke="#1c7ed6" stroke-width="2"/>
+<text x="182" y="98" font-size="13" font-weight="700" fill="#e03131">+</text>
+<text x="182" y="112" font-size="13" font-weight="700" fill="#1c7ed6">−</text>
+<rect x="25.5" y="91.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="25.5" y="105.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="37.5" y="91.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="37.5" y="105.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="49.5" y="91.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="49.5" y="105.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="61.5" y="91.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="61.5" y="105.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="73.5" y="91.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="73.5" y="105.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="85.5" y="91.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="85.5" y="105.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="97.5" y="91.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="97.5" y="105.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="109.5" y="91.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="109.5" y="105.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="121.5" y="91.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="121.5" y="105.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="133.5" y="91.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="133.5" y="105.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="145.5" y="91.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="145.5" y="105.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="157.5" y="91.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="157.5" y="105.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="169.5" y="91.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="169.5" y="105.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<path d="M106 124 H170" stroke="#ddd6c6" stroke-width="1"/>
+<rect x="109.5" y="129.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="109.5" y="141.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="109.5" y="153.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="109.5" y="165.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="109.5" y="177.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="121.5" y="129.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="121.5" y="141.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="121.5" y="153.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="121.5" y="165.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="121.5" y="177.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="133.5" y="129.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="133.5" y="141.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="133.5" y="153.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="133.5" y="165.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="133.5" y="177.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="145.5" y="129.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="145.5" y="141.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="145.5" y="153.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="145.5" y="165.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="145.5" y="177.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="157.5" y="129.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="157.5" y="141.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="157.5" y="153.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="157.5" y="165.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="157.5" y="177.5" width="5" height="5" rx="1" fill="#6b6457"/>
+<rect x="155" y="125" width="10" height="62" rx="3" fill="none" stroke="#e8611a" stroke-width="1.6"/>
+<rect x="158" y="422" width="88" height="104" rx="4" fill="#1f7a4d"/>
+<rect x="178" y="410" width="4" height="13" fill="#caa24a"/>
+<text x="180" y="437" font-size="10.4" font-weight="700" fill="#fff" text-anchor="middle">VCC</text>
+<rect x="200" y="410" width="4" height="13" fill="#caa24a"/>
+<text x="202" y="437" font-size="10.4" font-weight="700" fill="#fff" text-anchor="middle">OUT</text>
+<rect x="222" y="410" width="4" height="13" fill="#caa24a"/>
+<text x="224" y="437" font-size="10.4" font-weight="700" fill="#fff" text-anchor="middle">GND</text>
+<circle cx="202" cy="482" r="34" fill="#f8f7f3" stroke="#d8d4ca" stroke-width="1.2"/>
+<circle cx="202" cy="482" r="26" fill="none" stroke="#dedad0" stroke-width="1"/>
+<circle cx="202" cy="482" r="18" fill="none" stroke="#dedad0" stroke-width="1"/>
+<circle cx="202" cy="482" r="10" fill="none" stroke="#dedad0" stroke-width="1"/>
+<path d="M168 482 H236 M202 448 V516" stroke="#dedad0" stroke-width="1"/>
+<text x="264" y="458" font-family="Avenir Next, sans-serif" font-size="16.5" font-weight="700" fill="#15212d">Le détecteur de mouvement</text>
+<text x="264" y="475" font-family="Avenir Next, sans-serif" font-size="13.5" fill="#4a545e">HC-SR501, dôme vers toi, broches vers la carte</text>
+<path d="M122 51 C122 66, 88 70, 100 94" stroke="#111" stroke-width="4.4" fill="none" stroke-linecap="round"/>
+<path d="M122 51 C122 66, 88 70, 100 94" stroke="#e03131" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<circle cx="100" cy="94" r="3" fill="#c0c0b8" stroke="#111" stroke-width="1"/>
+<path d="M136 51 C136 70, 100 84, 112 108" stroke="#111" stroke-width="4.4" fill="none" stroke-linecap="round"/>
+<path d="M136 51 C136 70, 100 84, 112 108" stroke="#f1f3f5" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<circle cx="112" cy="108" r="3" fill="#c0c0b8" stroke="#111" stroke-width="1"/>
+<path d="M129 51 C129 78, 160 96, 160 132" stroke="#111" stroke-width="4.4" fill="none" stroke-linecap="round"/>
+<path d="M129 51 C129 78, 160 96, 160 132" stroke="#2f9e44" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<circle cx="160" cy="132" r="3" fill="#c0c0b8" stroke="#111" stroke-width="1"/>
+<text x="300" y="86" font-family="Avenir Next, sans-serif" font-size="16.5" font-weight="700" fill="#15212d">Le ruban de LED</text>
+<text x="300" y="102" font-family="Avenir Next, sans-serif" font-size="13.5" fill="#4a545e">déroulé ; son petit câble va dans la plaque</text>
+<text x="200" y="136" font-family="Avenir Next, sans-serif" font-size="16.5" font-weight="700" fill="#15212d">← La plaque d’essai</text>
+<text x="218" y="152" font-family="Avenir Next, sans-serif" font-size="13.5" fill="#4a545e">bandes + et − : multiprise ; colonne : 5 trous reliés</text>
+<g fill="none" stroke-linecap="round">
+<path d="M202 410 C202 376, 226 370, 226 345" stroke="#111" stroke-width="6.6"/>
+<path d="M202 410 C202 376, 226 370, 226 345" stroke="#fab005" stroke-width="3.8"/>
+<path d="M224 410 C224 378, 160 372, 160 345" stroke="#111" stroke-width="6.6"/>
+<path d="M224 410 C224 378, 160 372, 160 345" stroke="#495057" stroke-width="3.8"/>
+<path d="M28 94 C8 110, 4 320, 52 368 C100 378, 180 372, 180 410" stroke="#111" stroke-width="6.6"/>
+<path d="M28 94 C8 110, 4 320, 52 368 C100 378, 180 372, 180 410" stroke="#f08c00" stroke-width="3.8"/>
+<path d="M160 180 C160 192, 182 192, 182 205" stroke="#111" stroke-width="6.6"/>
+<path d="M160 180 C160 192, 182 192, 182 205" stroke="#2f9e44" stroke-width="3.8"/>
+<path d="M64 108 C64 142, 160 172, 160 205" stroke="#111" stroke-width="6.6"/>
+<path d="M64 108 C64 142, 160 172, 160 205" stroke="#495057" stroke-width="3.8"/>
+<path d="M40 94 C40 132, 138 168, 138 205" stroke="#111" stroke-width="6.6"/>
+<path d="M40 94 C40 132, 138 168, 138 205" stroke="#e03131" stroke-width="3.8"/>
+</g>
+<g font-family="Avenir Next, sans-serif" font-size="12" font-weight="700" text-anchor="middle">
+<circle cx="63.7" cy="130.0" r="9" fill="#fff" stroke="#15212d" stroke-width="1.5"/>
+<text x="63.7" y="134.3" fill="#15212d">1</text>
+<circle cx="112.0" cy="156.9" r="9" fill="#fff" stroke="#15212d" stroke-width="1.5"/>
+<text x="112.0" y="161.2" fill="#15212d">2</text>
+<circle cx="171.0" cy="192.1" r="9" fill="#fff" stroke="#15212d" stroke-width="1.5"/>
+<text x="171.0" y="196.4" fill="#15212d">3</text>
+<circle cx="15.3" cy="151.2" r="9" fill="#fff" stroke="#15212d" stroke-width="1.5"/>
+<text x="15.3" y="155.5" fill="#15212d">4</text>
+<circle cx="163.9" cy="355.9" r="9" fill="#fff" stroke="#15212d" stroke-width="1.5"/>
+<text x="163.9" y="360.2" fill="#15212d">5</text>
+<circle cx="222.2" cy="360.9" r="9" fill="#fff" stroke="#15212d" stroke-width="1.5"/>
+<text x="222.2" y="365.2" fill="#15212d">6</text>
+</g>
+</g></svg></div>
+    <div class="cables">        <div class="notes" style="border-top:0;padding-top:0;margin-bottom:4mm">
+          <p><b>Petit câble du ruban :</b> rouge dans la bande +, blanc dans la bande −, vert dans une colonne. Fil rouge, câbles 1 et 4 : <b>la même bande +</b>.</p>
+        </div>
+        <h3>Le 5 V et GND, par la plaque</h3>
+        <ol>
+          <li><span class="pastille">1</span><span class="trait" style="--c:#e03131"></span><span class="lien">plaque&nbsp;+<span class="fl">→</span>VIN <em>bande +</em></span></li>
+          <li><span class="pastille">2</span><span class="trait" style="--c:#495057"></span><span class="lien">plaque&nbsp;−<span class="fl">→</span>GND <em>à côté de VIN</em></span></li>
+        </ol>
+        <h3>Les données du ruban</h3>
+        <ol>
+          <li><span class="pastille">3</span><span class="trait" style="--c:#2f9e44"></span><span class="lien">DIN<span class="fl">→</span>D13 <em>colonne du fil vert</em></span></li>
+        </ol>
+        <h3>Le détecteur</h3>
+        <ol>
+          <li><span class="pastille">4</span><span class="trait" style="--c:#f08c00"></span><span class="lien">plaque&nbsp;+<span class="fl">→</span>VCC</span></li>
+          <li><span class="pastille">5</span><span class="trait" style="--c:#495057"></span><span class="lien">GND<span class="fl">→</span>GND <em>à côté de 3V3</em></span></li>
+          <li><span class="pastille">6</span><span class="trait" style="--c:#fab005"></span><span class="lien">OUT<span class="fl">→</span>D4</span></li>
+        </ol><div class="notes"><p><b>Câbles 1 à 4 <span class="nowrap">mâle-femelle</span></b>, 5 et 6 <span class="nowrap">femelle-femelle</span>.</p><p><b>Ce programme remplace WLED</b> sur la carte. Pour retrouver la guirlande de la fiche 05, réinstalle WLED.</p></div></div>
+  </div>
+</section>
+<div class="deux">
+  <section><h2>Pas à pas</h2><ol class="etapes"><li><span>Gestionnaire de bibliothèques : installe <b>Adafruit NeoPixel</b>.</span></li><li><span>Sous le détecteur, tourne les deux vis orange à fond dans le sens inverse des aiguilles, comme à la fiche 04.</span></li><li><span>Carte débranchée, déroule le ruban et fais le montage du dessin : <b>6 câbles</b>.</span></li><li><span>Ouvre <span class="mono">08-lumiere-de-passage.ino</span> et <span class="nowrap">téléverse-le</span> (<b>ESP32 Dev Module</b>). Rien à remplir, pas de <span class="nowrap">Wi-Fi</span>.</span></li><li><span>Branche la carte sur le chargeur : une minute de mise en route, la première LED clignote en bleu.</span></li><li><span>Passe devant : la guirlande s’allume en vague, et s’éteint 30 secondes après le dernier mouvement.</span></li></ol></section>
+  <section><h2>Il te faut</h2><ul class="cocher"><li><label><input type="checkbox"> <span>La carte <b>ESP32</b></span></label></li><li><label><input type="checkbox"> <span>Le <b>ruban de LED</b> et son petit câble</span></label></li><li><label><input type="checkbox"> <span>Le <b>détecteur de mouvement</b></span></label></li><li><label><input type="checkbox"> <span>La petite <b>plaque d’essai</b></span></label></li><li><label><input type="checkbox"> <span>4 câbles <b><span class="nowrap">mâle-femelle</span></b> et 2&nbsp;<b><span class="nowrap">femelle-femelle</span></b></span></label></li><li><label><input type="checkbox"> <span>Un câble <b><span class="nowrap">USB-C</span></b> <em>qui transporte les données</em>, et un <b>chargeur</b> d’au moins 1 A</span></label></li></ul></section>
+</div>
+<section><h2>Si ça bloque</h2><ul class="depannage"><li><b>Ne s’allume jamais :</b> attends la fin de la minute de mise en route, puis vérifie les câbles 4 et 6.</li><li><b>Reste allumée sans fin :</b> les deux vis ne sont pas à fond ; <span class="nowrap">tourne-les</span> dans le sens inverse des aiguilles, comme à la fiche 04.</li><li><b>LED aux couleurs folles :</b> vérifie le câble 2 et le fil blanc dans la bande −.</li><li><b>La carte redémarre :</b> prends un chargeur d’au moins 1 A, ou baisse <span class="mono">LUMIERE_MAX</span> en haut du programme.</li></ul></section>
+<section class="ia">
+  <h2>Demander à une IA</h2>
+  <p>Ce bouton copie toute la fiche (matériel, câblage, étapes, programme). <span class="nowrap">Colle-la</span> dans Claude ou une autre IA, puis pose ta question.</p>
+  <p class="boutons"><button type="button" class="bouton second" data-copie="ia">Copier la fiche pour une IA</button></p>
+  <template id="contexte">Je monte « La lumière de passage », la fiche 08 d&#x27;un kit pour débuter avec l&#x27;ESP32.
+Quelqu&#x27;un passe dans le couloir la nuit ? La guirlande s&#x27;allume doucement.
+
+Ma carte : ESP32 DevKit V1 à 30 broches (ESP32 Dev Module dans Arduino IDE), en USB-C.
+Ses entrées ne supportent que 3,3 V. Elle ne voit que le Wi-Fi 2,4 GHz.
+
+Matériel :
+  - La carte ESP32
+  - Le ruban de LED et son petit câble
+  - Le détecteur de mouvement
+  - La petite plaque d&#x27;essai
+  - 4 câbles mâle-femelle et 2 femelle-femelle
+  - Un câble USB-C qui transporte les données, et un chargeur d&#x27;au moins 1 A
+
+Câblage (départ -&gt; arrivée) :
+  1. plaque d&#x27;essai, bande + -&gt; carte VIN, câble rouge
+  2. plaque d&#x27;essai, bande − -&gt; carte GND (la GND à côté de VIN), câble noir
+  3. plaque d&#x27;essai, colonne du fil DIN du ruban -&gt; carte D13, câble vert
+  4. plaque d&#x27;essai, bande + -&gt; détecteur HC-SR501 VCC, câble orange
+  5. détecteur HC-SR501 GND -&gt; carte GND (la GND à côté de 3V3), câble noir
+  6. détecteur HC-SR501 OUT -&gt; carte D4, câble jaune
+
+Étapes de la fiche :
+  1. Gestionnaire de bibliothèques : installe Adafruit NeoPixel.
+  2. Sous le détecteur, tourne les deux vis orange à fond dans le sens inverse des aiguilles, comme à la fiche 04.
+  3. Carte débranchée, déroule le ruban et fais le montage du dessin : 6 câbles.
+  4. Ouvre 08-lumiere-de-passage.ino et téléverse-le (ESP32 Dev Module). Rien à remplir, pas de Wi-Fi.
+  5. Branche la carte sur le chargeur : une minute de mise en route, la première LED clignote en bleu.
+  6. Passe devant : la guirlande s&#x27;allume en vague, et s&#x27;éteint 30 secondes après le dernier mouvement.
+
+Aide-moi en français, une étape à la fois. Si tu changes une broche du programme, dis-moi quel câble déplacer.</template>
+</section>
+<section><h2>Liens utiles</h2><ul class="liens"><li><a href="https://github.com/adafruit/Adafruit_NeoPixel">Adafruit NeoPixel</a> <span>la bibliothèque du ruban</span></li><li><a href="https://install.wled.me">Installer WLED</a> <span>dans Chrome ou Edge, sur l’ordinateur</span></li></ul></section>
+<nav class="suite" aria-label="Fiches voisines"><a href="/07">← Fiche 07</a><a href="/09">Fiche 09 →</a></nav>
+</main>
+<footer class="pied">
+  <p><a href="/">Toutes les fiches</a><a href="https://github.com/lelabodeseb/lelabodeseb.github.io">Le dépôt sur GitHub</a><a href="https://github.com/lelabodeseb/lelabodeseb.github.io/archive/refs/heads/main.zip">Tout télécharger</a></p>
+  <p>Le Labo de Seb · Noël 2026</p>
+</footer>
+<script src="/site/page.js" defer></script>
+</body>
+</html>

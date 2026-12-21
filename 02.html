@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>02 · Le bouton « À table ! » · Le Labo de Seb</title>
+<meta name="description" content="Un appui sur un bouton, et tous les téléphones de la maison sonnent.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#15212d">
+<link rel="icon" href="/site/icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/site/style.css">
+</head>
+<body class="fiche">
+<header class="entete">
+  <a class="marque" href="/">Le Labo de Seb</a>
+  <div class="numero">02</div>
+  <div class="titres">
+    <h1>Le bouton « À table ! »</h1>
+    <p class="chapo">Un appui sur un bouton, et tous les téléphones de la maison sonnent.</p>
+    <ul class="reperes"><li>Débutant</li><li>20 minutes</li><li>Rien à câbler</li><li><span class="nowrap">Wi-Fi</span></li></ul>
+  </div>
+</header>
+<main>
+<section class="depuis" data-fiche="02" aria-live="polite">
+  <h2>Depuis l’impression</h2>
+  <div class="contenu"><p>Je regarde s’il y a du nouveau…</p></div>
+</section>
+<section class="programme" data-code="/programmes/02-a-table/02-a-table.ino">
+  <h2>Le programme</h2>
+  <p><span class="nowrap">Télécharge-le</span> et <span class="nowrap">ouvre-le</span> dans Arduino IDE, ou <span class="nowrap">copie-le</span> dans un nouveau croquis. Les lignes surlignées sont à remplir.</p>
+  <p class="boutons"><a class="bouton" href="/programmes/02-a-table/02-a-table.ino" download="02-a-table.ino">Télécharger</a>
+    <button type="button" class="bouton second" data-copie="code">Copier</button>
+    <a class="discret" href="https://github.com/lelabodeseb/lelabodeseb.github.io/blob/main/programmes/02-a-table/02-a-table.ino">Voir sur GitHub</a></p>
+  <details><summary><span class="mono">02-a-table.ino</span></summary><pre tabindex="0"><code>Chargement…</code></pre></details>
+</section>
+<section>
+  <h2>Le montage</h2>
+  <div class="montage">
+    <div class="dessin"><svg viewBox="8 118 522 396" role="img" aria-label="Schéma : la carte ESP32 vue de dessus, USB à gauche, le bouton BOOT entouré en orange sous la prise USB, le bouton EN au-dessus.">
+<g font-family="Menlo, monospace">
+<path d="M80 275 H18" stroke="#a7acb2" stroke-width="11" stroke-linecap="round" fill="none"/>
+<text x="12" y="260" font-family="Avenir Next, sans-serif" font-size="13.5" fill="#4a545e">câble USB</text>
+<rect x="96" y="200" width="430" height="150" rx="8" fill="#1c2530"/>
+<rect x="78" y="253" width="28" height="44" rx="7" fill="#b7bbc1"/>
+<rect x="84" y="264" width="12" height="22" rx="4" fill="#7f858c"/>
+<rect x="106" y="226" width="16" height="16" rx="3" fill="#d5d8dc"/>
+<circle cx="114" cy="234" r="4" fill="#9aa0a6"/>
+<text x="114" y="255" font-size="9.5" fill="#dfe5ea" text-anchor="middle">EN</text>
+<rect x="106" y="308" width="16" height="16" rx="3" fill="#d5d8dc"/>
+<circle cx="114" cy="316" r="4" fill="#9aa0a6"/>
+<text x="114" y="302" font-size="9.5" fill="#dfe5ea" text-anchor="middle">BOOT</text>
+<rect x="146" y="259" width="32" height="32" rx="2" fill="#2e3742"/>
+<rect x="204" y="271" width="9" height="6" rx="1" fill="#e03131"/>
+<rect x="312" y="248" width="154" height="54" rx="3" fill="#cfd2d6" stroke="#a9aeb4" stroke-width="1.2"/>
+<text x="389" y="280" font-size="13" font-weight="700" fill="#3b434c" text-anchor="middle">ESP32</text>
+<path d="M474 296 V256 H482 V292 H490 V256 H498 V292 H506 V256 H514 V296" stroke="#caa24a" stroke-width="2.4" fill="none"/>
+<rect x="133" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="138" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(138 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">VIN</text>
+<rect x="155" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="160" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(160 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">GND</text>
+<rect x="177" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="182" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(182 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D13</text>
+<rect x="199" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="204" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(204 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D12</text>
+<rect x="221" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="226" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(226 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D14</text>
+<rect x="243" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="248" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(248 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D27</text>
+<rect x="265" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="270" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(270 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D26</text>
+<rect x="287" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="292" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(292 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D25</text>
+<rect x="309" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="314" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(314 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D33</text>
+<rect x="331" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="336" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(336 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D32</text>
+<rect x="353" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="358" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(358 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D35</text>
+<rect x="375" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="380" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(380 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D34</text>
+<rect x="397" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="402" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(402 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">VN</text>
+<rect x="419" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="424" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(424 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">VP</text>
+<rect x="441" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="446" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(446 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">EN</text>
+<rect x="133" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="138" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(138 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">3V3</text>
+<rect x="155" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="160" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(160 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">GND</text>
+<rect x="177" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="182" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(182 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">D15</text>
+<rect x="199" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="204" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(204 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">D2</text>
+<rect x="221" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="226" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(226 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">D4</text>
+<rect x="243" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="248" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(248 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">RX2</text>
+<rect x="265" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="270" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(270 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">TX2</text>
+<rect x="287" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="292" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(292 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">D5</text>
+<rect x="309" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="314" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(314 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">D18</text>
+<rect x="331" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="336" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(336 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">D19</text>
+<rect x="353" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="358" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(358 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">D21</text>
+<rect x="375" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="380" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(380 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">RX0</text>
+<rect x="397" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="402" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(402 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">TX0</text>
+<rect x="419" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="424" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(424 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">D22</text>
+<rect x="441" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="446" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(446 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">D23</text>
+<circle cx="114" cy="316" r="13" fill="none" stroke="#e8611a" stroke-width="3"/>
+<path d="M100 372 C100 352 104 340 108 330" stroke="#e8611a" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<path d="M101 334 L108 328 L112 337" stroke="#e8611a" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="18" y="392" font-family="Avenir Next, sans-serif" font-size="16.5" font-weight="700" fill="#15212d">Le bouton BOOT</text>
+<text x="18" y="409" font-family="Avenir Next, sans-serif" font-size="13.5" fill="#4a545e">c’est ton bouton « À table ! »</text>
+<circle cx="114" cy="234" r="13" fill="none" stroke="#868e96" stroke-width="2" stroke-dasharray="3 3"/>
+<path d="M120 222 C130 170 160 150 196 140" stroke="#868e96" stroke-width="1.8" fill="none" stroke-dasharray="3 3"/>
+<text x="202" y="136" font-family="Avenir Next, sans-serif" font-size="14.5" font-weight="700" fill="#15212d">EN : redémarre la carte</text>
+<text x="202" y="151" font-family="Avenir Next, sans-serif" font-size="13.5" fill="#4a545e">pas celui-là pour le dîner</text>
+<rect x="248" y="396" width="72" height="112" rx="10" fill="#15212d"/>
+<rect x="252" y="400" width="64" height="104" rx="7" fill="#dfe7ee"/>
+<rect x="275.0" y="404" width="18" height="4" rx="2" fill="#15212d"/>
+<rect x="254" y="418" width="60" height="40" rx="6" fill="#fff"/>
+<text x="284.0" y="435.0" font-family="Avenir Next, sans-serif" font-size="12.5" font-weight="700" fill="#15212d" text-anchor="middle">À table !</text>
+<text x="284.0" y="450.0" font-family="Avenir Next, sans-serif" font-size="10.5" font-weight="400" fill="#4a545e" text-anchor="middle">c’est prêt</text>
+<path d="M243.5 426 q-5 12 0 24" stroke="#e8611a" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<path d="M324.5 426 q5 12 0 24" stroke="#e8611a" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<rect x="345" y="396" width="72" height="112" rx="10" fill="#15212d"/>
+<rect x="349" y="400" width="64" height="104" rx="7" fill="#dfe7ee"/>
+<rect x="372.0" y="404" width="18" height="4" rx="2" fill="#15212d"/>
+<rect x="351" y="418" width="60" height="40" rx="6" fill="#fff"/>
+<text x="381.0" y="435.0" font-family="Avenir Next, sans-serif" font-size="12.5" font-weight="700" fill="#15212d" text-anchor="middle">À table !</text>
+<text x="381.0" y="450.0" font-family="Avenir Next, sans-serif" font-size="10.5" font-weight="400" fill="#4a545e" text-anchor="middle">c’est prêt</text>
+<path d="M340.5 426 q-5 12 0 24" stroke="#e8611a" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<path d="M421.5 426 q5 12 0 24" stroke="#e8611a" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<rect x="442" y="396" width="72" height="112" rx="10" fill="#15212d"/>
+<rect x="446" y="400" width="64" height="104" rx="7" fill="#dfe7ee"/>
+<rect x="469.0" y="404" width="18" height="4" rx="2" fill="#15212d"/>
+<rect x="448" y="418" width="60" height="40" rx="6" fill="#fff"/>
+<text x="478.0" y="435.0" font-family="Avenir Next, sans-serif" font-size="12.5" font-weight="700" fill="#15212d" text-anchor="middle">À table !</text>
+<text x="478.0" y="450.0" font-family="Avenir Next, sans-serif" font-size="10.5" font-weight="400" fill="#4a545e" text-anchor="middle">c’est prêt</text>
+<path d="M437.5 426 q-5 12 0 24" stroke="#e8611a" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<path d="M518.5 426 q5 12 0 24" stroke="#e8611a" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<g fill="none" stroke-linecap="round">
+</g>
+<g font-family="Avenir Next, sans-serif" font-size="12" font-weight="700" text-anchor="middle">
+</g>
+</g></svg></div>
+    <div class="cables">        <h3>Rien à câbler</h3>
+        <div class="notes" style="border-top:0;padding-top:0;margin-bottom:4mm">
+          <p>Le bouton <b>BOOT</b> et la petite lumière bleue sont déjà soudés sur la carte. Une fois le programme téléversé, il suffit de la brancher sur un chargeur USB.</p>
+        </div>
+        <h3>Ce que dit la lumière bleue</h3>
+        <div class="notes" style="border-top:0;padding-top:0">
+          <p><b>Clignote vite au démarrage :</b> elle cherche le <span class="nowrap"><span class="nowrap">Wi-Fi</span></span>.</p>
+          <p><b>Allumée sans bouger :</b> prête, tu peux appuyer.</p>
+          <p><b>Trois clignotements :</b> le message est parti.</p>
+          <p><b>Clignote très vite :</b> pas d’Internet, rien n’est parti.</p>
+        </div>
+        <div class="notes" style="margin-top:4mm">
+          <p><b>Le sujet ntfy est un mot de passe.</b> Qui le connaît peut lire et écrire. Choisis un nom introuvable : lettres sans accent, chiffres, tirets (-) ou tirets bas (_).</p>
+        </div></div>
+  </div>
+</section>
+<div class="deux">
+  <section><h2>Pas à pas</h2><ol class="etapes"><li><span>Sur chaque téléphone de la maison, installe l’appli gratuite <b>ntfy</b> et <span class="nowrap">abonne-toi</span> à un même sujet, un nom introuvable avec des lettres et des chiffres au hasard.</span></li><li><span>Ouvre <span class="mono">02-a-table.ino</span> et écris en haut le nom et le mot de passe du <span class="nowrap">Wi-Fi</span>, puis ce nom de sujet.</span></li><li><span>Branche la carte, choisis <b>ESP32 Dev Module</b> et son port, puis clique sur <b>Téléverser</b> (la flèche →). Aucune bibliothèque à installer.</span></li><li><span>La lumière bleue clignote, puis reste allumée : la carte est prête.</span></li><li><span>Un appui sur <b>BOOT</b> : les téléphones sonnent <b>« À table ! »</b>. Un appui de 2 secondes : <b>« Dans 5 minutes »</b>.</span></li><li><span>Pose la carte près de la cuisine, sur un chargeur USB.</span></li></ol></section>
+  <section><h2>Il te faut</h2><ul class="cocher"><li><label><input type="checkbox"> <span>La carte <b>ESP32</b></span></label></li><li><label><input type="checkbox"> <span>Un câble <b><span class="nowrap">USB-C</span></b> <em>qui transporte les données</em></span></label></li><li><label><input type="checkbox"> <span>Un <b>chargeur USB</b></span></label></li><li><label><input type="checkbox"> <span>Un téléphone par personne, avec l’appli <b>ntfy</b> <em>(gratuite)</em></span></label></li><li><label><input type="checkbox"> <span>Le nom et le mot de passe du <b class="nowrap"><span class="nowrap">Wi-Fi</span></b></span></label></li></ul></section>
+</div>
+<section><h2>Si ça bloque</h2><ul class="depannage"><li><b>Rien ne sonne :</b> le sujet doit être écrit pareil partout, majuscules comprises, et ntfy doit avoir le droit d’envoyer des notifications.</li><li><b>La carte redémarre quand tu appuies :</b> c’est le bouton <b>EN</b>. <b>BOOT</b> est de l’autre côté de la prise USB.</li><li><b>La lumière clignote très vite :</b> la carte n’a pas Internet. Vérifie le <span class="nowrap">Wi-Fi</span> : elle ne voit que le 2,4 GHz.</li><li><b>« Failed to connect » au téléversement :</b> garde <b>BOOT</b> enfoncé pendant « Connecting… ».</li></ul></section>
+<section class="ia">
+  <h2>Demander à une IA</h2>
+  <p>Ce bouton copie toute la fiche (matériel, câblage, étapes, programme). <span class="nowrap">Colle-la</span> dans Claude ou une autre IA, puis pose ta question.</p>
+  <p class="boutons"><button type="button" class="bouton second" data-copie="ia">Copier la fiche pour une IA</button></p>
+  <template id="contexte">Je monte « Le bouton « À table ! » », la fiche 02 d&#x27;un kit pour débuter avec l&#x27;ESP32.
+Un appui sur un bouton, et tous les téléphones de la maison sonnent.
+
+Ma carte : ESP32 DevKit V1 à 30 broches (ESP32 Dev Module dans Arduino IDE), en USB-C.
+Ses entrées ne supportent que 3,3 V. Elle ne voit que le Wi-Fi 2,4 GHz.
+
+Matériel :
+  - La carte ESP32
+  - Un câble USB-C qui transporte les données
+  - Un chargeur USB
+  - Un téléphone par personne, avec l&#x27;appli ntfy (gratuite)
+  - Le nom et le mot de passe du Wi-Fi
+
+Câblage : aucun.
+
+Étapes de la fiche :
+  1. Sur chaque téléphone de la maison, installe l&#x27;appli gratuite ntfy et abonne-toi à un même sujet, un nom introuvable avec des lettres et des chiffres au hasard.
+  2. Ouvre 02-a-table.ino et écris en haut le nom et le mot de passe du Wi-Fi, puis ce nom de sujet.
+  3. Branche la carte, choisis ESP32 Dev Module et son port, puis clique sur Téléverser (la flèche →). Aucune bibliothèque à installer.
+  4. La lumière bleue clignote, puis reste allumée : la carte est prête.
+  5. Un appui sur BOOT : les téléphones sonnent « À table ! ». Un appui de 2 secondes : « Dans 5 minutes ».
+  6. Pose la carte près de la cuisine, sur un chargeur USB.
+
+Aide-moi en français, une étape à la fois. Si tu changes une broche du programme, dis-moi quel câble déplacer.</template>
+</section>
+<section><h2>Liens utiles</h2><ul class="liens"><li><a href="https://docs.ntfy.sh/subscribe/phone/">ntfy sur téléphone</a> <span>installer l’appli, s’abonner</span></li><li><a href="https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers">Pilote CP210x</a> <span>si la carte n’apparaît pas</span></li></ul></section>
+<nav class="suite" aria-label="Fiches voisines"><a href="/01">← Fiche 01</a><a href="/03">Fiche 03 →</a></nav>
+</main>
+<footer class="pied">
+  <p><a href="/">Toutes les fiches</a><a href="https://github.com/lelabodeseb/lelabodeseb.github.io">Le dépôt sur GitHub</a><a href="https://github.com/lelabodeseb/lelabodeseb.github.io/archive/refs/heads/main.zip">Tout télécharger</a></p>
+  <p>Le Labo de Seb · Noël 2026</p>
+</footer>
+<script src="/site/page.js" defer></script>
+</body>
+</html>

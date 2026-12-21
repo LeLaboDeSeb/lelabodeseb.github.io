@@ -1,0 +1,108 @@
+/* Le Labo de Seb : les couleurs et le nombre d'or des fiches imprimées, pour l'écran. */
+:root {
+  --encre: #15212d; --encre-douce: #3b4652; --gris: #515b65; --filet: #d9d4c7; --fond: #fff;
+  --accent: #e8611a; --accent-fonce: #b8430a; --clair: #faf7f1;
+  --phi: 1.618;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { font-family: "Avenir Next", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 17px; line-height: 1.5; color: var(--encre); background: var(--fond); }
+a { color: var(--accent-fonce); text-underline-offset: 0.16em; text-decoration-thickness: 1px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+main { max-width: 1040px; margin: 0 auto; padding: 28px 20px 40px; display: grid; gap: 38px; }
+main > *, .deux > * { min-width: 0; }
+h2 { font-size: calc(1rem * var(--phi)); line-height: 1.15; letter-spacing: -0.012em; padding-bottom: 9px; margin-bottom: 15px; border-bottom: 1px solid var(--filet); }
+.nowrap { white-space: nowrap; }
+.mono, pre, .lien { font-family: ui-monospace, Menlo, Consolas, monospace; }
+.mono { font-size: 0.9em; overflow-wrap: anywhere; }
+
+.entete { background: var(--encre); color: #fff; padding: 20px 20px 26px; display: grid; grid-template-columns: auto 1fr; column-gap: 18px; row-gap: 14px; align-items: start; }
+.entete .marque { grid-column: 1 / -1; color: #c9d2db; text-decoration: none; font-weight: 600; font-size: 0.86rem; }
+.entete .numero { font-family: Futura, "Avenir Next", "Segoe UI", sans-serif; font-weight: 800; font-size: 4.2rem; line-height: 0.84; color: var(--accent); letter-spacing: -0.03em; }
+h1 { font-size: calc(1.12rem * var(--phi)); line-height: 1.08; letter-spacing: -0.018em; }
+.chapo { font-size: 1.12rem; line-height: 1.36; color: #e6ebf0; margin-top: 7px; }
+.reperes { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 11px; font-size: 0.86rem; font-weight: 600; color: #c9d2db; }
+
+.depuis { background: var(--clair); border-radius: 12px; padding: 17px 18px; }
+.depuis h2 { font-size: 1rem; border: 0; padding: 0; margin: 0 0 3px; letter-spacing: 0; }
+.depuis ul { list-style: none; display: grid; gap: 9px; }
+.depuis time { font-weight: 600; }
+.depuis.change { background: #fdeadd; }
+
+.boutons { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 15px; }
+.bouton { display: inline-flex; align-items: center; min-height: 46px; padding: 0 20px; border-radius: 10px; font: inherit; font-weight: 600; cursor: pointer; text-decoration: none; background: var(--accent-fonce); color: #fff; border: 2px solid var(--accent-fonce); }
+.bouton.second { background: #fff; color: var(--accent-fonce); }
+.bouton:hover { background: #93350a; border-color: #93350a; color: #fff; }
+.discret { display: inline-flex; align-items: center; min-height: 46px; }
+details { margin-top: 15px; border: 1px solid var(--filet); border-radius: 12px; overflow: hidden; }
+summary { cursor: pointer; padding: 12px 16px; font-weight: 600; background: var(--clair); }
+pre { max-height: 70vh; overflow: auto; padding: 14px 16px; font-size: 13px; line-height: 1.55; tab-size: 2; }
+pre mark { background: #ffe1cc; color: inherit; display: block; margin: 0 -16px; padding: 0 16px; min-width: max-content; }
+
+.montage { display: grid; gap: 22px; }
+.dessin svg { width: 100%; height: auto; display: block; }
+.dessin.large { margin-bottom: 20px; }
+.cables h3 { font-size: 1rem; margin-bottom: 8px; }
+.cables ol { list-style: none; display: grid; gap: 7px; margin-bottom: 18px; }
+.cables li { display: grid; grid-template-columns: 26px 18px 1fr; gap: 9px; align-items: center; }
+.pastille { width: 25px; height: 25px; border: 1.5px solid var(--encre); border-radius: 50%; font-size: 0.8rem; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; }
+.trait { width: 18px; height: 8px; border-radius: 4px; border: 1.5px solid #111; background: var(--c); }
+.lien { font-size: 0.9rem; font-weight: 700; }
+.lien .fl { color: var(--accent-fonce); padding: 0 5px; }
+.lien em { font-family: "Avenir Next", "Segoe UI", Roboto, sans-serif; font-style: normal; font-weight: 400; color: var(--gris); }
+.notes { display: grid; gap: 10px; color: var(--encre-douce); font-size: 0.95rem; }
+.notes b { color: var(--encre); }
+
+.deux, .sommaire-deux { display: grid; gap: 38px; }
+.sommaire-deux { gap: 0; }
+.deux svg { width: 100%; height: auto; display: block; margin-bottom: 10px; }
+.etapes { list-style: none; counter-reset: e; display: grid; gap: 11px; }
+.etapes li { counter-increment: e; display: grid; grid-template-columns: 26px 1fr; gap: 8px; }
+.etapes li::before { content: counter(e); font-family: Futura, "Avenir Next", "Segoe UI", sans-serif; font-weight: 800; font-size: 1.35rem; line-height: 1.12; color: var(--accent); }
+.cocher { list-style: none; display: grid; gap: 4px; }
+.cocher label { display: grid; grid-template-columns: 20px 1fr; gap: 10px; padding: 4px 0; cursor: pointer; }
+.cocher input { width: 18px; height: 18px; margin-top: 4px; accent-color: var(--accent-fonce); }
+.cocher em { font-style: normal; color: var(--gris); }
+.cocher input:checked + span { color: var(--gris); }
+.libre .cocher li { padding-left: 18px; position: relative; }
+.libre .cocher li::before, .regles li::before { content: "›"; position: absolute; left: 3px; color: var(--accent-fonce); font-weight: 700; }
+.regles { list-style: none; display: grid; gap: 8px; }
+.regles li { padding-left: 18px; position: relative; }
+.depannage { list-style: none; display: grid; gap: 13px; }
+.liens { list-style: none; display: grid; gap: 9px; }
+.liens span { color: var(--gris); }
+table.sommaire { width: 100%; border-collapse: collapse; }
+.sommaire td { padding: 9px 6px; border-bottom: 1px solid var(--filet); }
+.sommaire .n { font-weight: 800; color: var(--accent-fonce); width: 38px; }
+.sommaire .p { color: var(--gris); text-align: right; }
+.idees, .aide { display: grid; gap: 24px; }
+.idee h3 { font-size: 1.12rem; line-height: 1.25; margin-bottom: 4px; }
+.idee .pieces { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 14px; margin-top: 5px; font-size: 0.92rem; color: var(--gris); }
+.idee .etat { color: var(--accent-fonce); font-weight: 600; }
+.suite { display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid var(--filet); padding-top: 12px; }
+.suite a, .pied a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+
+.accueil { background: var(--encre); color: #fff; padding: 34px 20px 38px; text-align: center; }
+.cercle { position: relative; width: min(76vw, 340px); margin: 0 auto 20px; }
+.cercle svg { display: block; width: 100%; overflow: visible; }
+.cercle h1 { position: absolute; inset: 0; display: grid; place-content: center; font-size: clamp(2rem, 10vw, 2.9rem); line-height: 1; }
+.accueil .chapo { max-width: 22em; margin: 0 auto; text-wrap: balance; }
+.fiches { list-style: none; display: grid; }
+.fiches a { display: grid; grid-template-columns: 58px 1fr; align-items: center; padding: 13px 0; border-bottom: 1px solid var(--filet); color: inherit; text-decoration: none; }
+.fiches .n { font-family: Futura, "Avenir Next", "Segoe UI", sans-serif; font-weight: 800; font-size: 1.9rem; line-height: 1; color: var(--accent); }
+.fiches .t { display: grid; }
+.fiches .t span { color: var(--gris); }
+.fiches a:hover b { color: var(--accent-fonce); text-decoration: underline; text-underline-offset: 0.16em; }
+
+.pied { border-top: 1px solid var(--filet); padding: 14px 20px 30px; max-width: 1040px; margin: 0 auto; font-size: 0.92rem; color: var(--gris); display: grid; gap: 4px; }
+.pied p { display: flex; flex-wrap: wrap; gap: 0 22px; }
+
+@media (min-width: 820px) {
+  .entete { padding: 24px max(20px, calc((100vw - 1000px) / 2)) 32px; column-gap: 28px; }
+  .entete .numero { font-size: 6rem; }
+  h1 { font-size: calc(1.35rem * var(--phi)); } .chapo { font-size: 1.35rem; }
+  .montage, .deux { grid-template-columns: 1.6fr 1fr; gap: 42px; }
+  .depannage, .idees, .aide, .fiches, .sommaire-deux { grid-template-columns: 1fr 1fr; column-gap: 42px; }
+  .cercle { width: 380px; } .cercle h1 { font-size: 3.3rem; }
+  .dessin.large { max-width: 760px; }
+}

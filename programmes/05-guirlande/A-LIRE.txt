@@ -1,0 +1,17 @@
+Le Labo de Seb - Fiche 05 - La guirlande
+
+Pas de programme à téléverser pour cette fiche : la guirlande utilise WLED, un logiciel
+libre tout prêt.
+
+1. Sur l'ordinateur, ouvre https://install.wled.me dans Chrome ou Edge.
+2. Branche la carte seule, clique sur Install et choisis son port.
+3. À la fin, donne le nom et le mot de passe du Wi-Fi (sinon : réseau WLED-AP,
+   mot de passe wled1234, page 4.3.2.1).
+4. Dans l'appli WLED du téléphone : Config, LED & Hardware (ou LED Preferences selon la
+   version), Length 60, GPIO 13, Save.
+5. Ne monte pas la limite de courant (850 mA) : l'USB ne peut pas en donner plus.
+
+Les fiches 08 et 09 remplacent WLED par leur propre programme ; pour revenir à la
+guirlande, il suffit de réinstaller WLED.
+
+La page de cette fiche : https://lelabodeseb.github.io/05

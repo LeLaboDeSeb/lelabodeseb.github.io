@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>07 · Les avions d&#x27;Anse · Le Labo de Seb</title>
+<meta name="description" content="Qui passe là-haut ? Les avions autour de la maison, en direct.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#15212d">
+<link rel="icon" href="/site/icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/site/style.css">
+</head>
+<body class="fiche">
+<header class="entete">
+  <a class="marque" href="/">Le Labo de Seb</a>
+  <div class="numero">07</div>
+  <div class="titres">
+    <h1>Les avions d’Anse</h1>
+    <p class="chapo">Qui passe <span class="nowrap">là-haut</span> ? Les avions autour de la maison, en direct.</p>
+    <ul class="reperes"><li>Débutant</li><li>30 minutes</li><li>4 câbles</li><li><span class="nowrap">Wi-Fi</span></li></ul>
+  </div>
+</header>
+<main>
+<section class="depuis" data-fiche="07" aria-live="polite">
+  <h2>Depuis l’impression</h2>
+  <div class="contenu"><p>Je regarde s’il y a du nouveau…</p></div>
+</section>
+<section class="programme" data-code="/programmes/07-avions/07-avions.ino">
+  <h2>Le programme</h2>
+  <p><span class="nowrap">Télécharge-le</span> et <span class="nowrap">ouvre-le</span> dans Arduino IDE, ou <span class="nowrap">copie-le</span> dans un nouveau croquis. Les lignes surlignées sont à remplir.</p>
+  <p class="boutons"><a class="bouton" href="/programmes/07-avions/07-avions.ino" download="07-avions.ino">Télécharger</a>
+    <button type="button" class="bouton second" data-copie="code">Copier</button>
+    <a class="discret" href="https://github.com/lelabodeseb/lelabodeseb.github.io/blob/main/programmes/07-avions/07-avions.ino">Voir sur GitHub</a></p>
+  <details><summary><span class="mono">07-avions.ino</span></summary><pre tabindex="0"><code>Chargement…</code></pre></details>
+</section>
+<section>
+  <h2>Le montage</h2>
+  <div class="montage">
+    <div class="dessin"><svg viewBox="0 0 600 566" role="img" aria-label="Schéma vu de dessus : l'écran 16×2 en haut, la carte ESP32 en dessous, USB à gauche, reliés par quatre câbles numérotés.">
+<g font-family="Menlo, monospace">
+<path d="M80 275 H18" stroke="#a7acb2" stroke-width="11" stroke-linecap="round" fill="none"/>
+<text x="12" y="260" font-family="Avenir Next, sans-serif" font-size="13.5" fill="#4a545e">câble USB</text>
+<rect x="96" y="200" width="430" height="150" rx="8" fill="#1c2530"/>
+<rect x="78" y="253" width="28" height="44" rx="7" fill="#b7bbc1"/>
+<rect x="84" y="264" width="12" height="22" rx="4" fill="#7f858c"/>
+<rect x="106" y="226" width="16" height="16" rx="3" fill="#d5d8dc"/>
+<circle cx="114" cy="234" r="4" fill="#9aa0a6"/>
+<text x="114" y="255" font-size="9.5" fill="#dfe5ea" text-anchor="middle">EN</text>
+<rect x="106" y="308" width="16" height="16" rx="3" fill="#d5d8dc"/>
+<circle cx="114" cy="316" r="4" fill="#9aa0a6"/>
+<text x="114" y="302" font-size="9.5" fill="#dfe5ea" text-anchor="middle">BOOT</text>
+<rect x="146" y="259" width="32" height="32" rx="2" fill="#2e3742"/>
+<rect x="204" y="271" width="9" height="6" rx="1" fill="#e03131"/>
+<rect x="312" y="248" width="154" height="54" rx="3" fill="#cfd2d6" stroke="#a9aeb4" stroke-width="1.2"/>
+<text x="389" y="280" font-size="13" font-weight="700" fill="#3b434c" text-anchor="middle">ESP32</text>
+<path d="M474 296 V256 H482 V292 H490 V256 H498 V292 H506 V256 H514 V296" stroke="#caa24a" stroke-width="2.4" fill="none"/>
+<rect x="133" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="138" cy="212" r="2" fill="#6b5420"/>
+<circle cx="138" cy="212" r="8.6" fill="none" stroke="#fff" stroke-width="1.8"/>
+<text transform="translate(138 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="13.5" font-weight="700" fill="#fff">VIN</text>
+<rect x="155" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="160" cy="212" r="2" fill="#6b5420"/>
+<circle cx="160" cy="212" r="8.6" fill="none" stroke="#fff" stroke-width="1.8"/>
+<text transform="translate(160 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="13.5" font-weight="700" fill="#fff">GND</text>
+<rect x="177" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="182" cy="212" r="2" fill="#6b5420"/>
+<circle cx="182" cy="212" r="8.6" fill="none" stroke="#fff" stroke-width="1.8"/>
+<text transform="translate(182 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="13.5" font-weight="700" fill="#fff">D13</text>
+<rect x="199" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="204" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(204 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D12</text>
+<rect x="221" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="226" cy="212" r="2" fill="#6b5420"/>
+<circle cx="226" cy="212" r="8.6" fill="none" stroke="#fff" stroke-width="1.8"/>
+<text transform="translate(226 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="13.5" font-weight="700" fill="#fff">D14</text>
+<rect x="243" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="248" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(248 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D27</text>
+<rect x="265" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="270" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(270 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D26</text>
+<rect x="287" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="292" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(292 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D25</text>
+<rect x="309" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="314" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(314 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D33</text>
+<rect x="331" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="336" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(336 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D32</text>
+<rect x="353" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="358" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(358 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D35</text>
+<rect x="375" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="380" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(380 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">D34</text>
+<rect x="397" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="402" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(402 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">VN</text>
+<rect x="419" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="424" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(424 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">VP</text>
+<rect x="441" y="207" width="10" height="10" fill="#caa24a"/>
+<circle cx="446" cy="212" r="2" fill="#6b5420"/>
+<text transform="translate(446 224) rotate(-90)" dy="0.36em" text-anchor="end" font-size="9.6" fill="#a3b0bc">EN</text>
+<rect x="133" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="138" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(138 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">3V3</text>
+<rect x="155" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="160" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(160 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">GND</text>
+<rect x="177" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="182" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(182 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">D15</text>
+<rect x="199" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="204" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(204 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">D2</text>
+<rect x="221" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="226" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(226 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">D4</text>
+<rect x="243" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="248" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(248 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">RX2</text>
+<rect x="265" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="270" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(270 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">TX2</text>
+<rect x="287" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="292" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(292 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">D5</text>
+<rect x="309" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="314" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(314 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">D18</text>
+<rect x="331" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="336" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(336 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">D19</text>
+<rect x="353" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="358" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(358 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">D21</text>
+<rect x="375" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="380" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(380 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">RX0</text>
+<rect x="397" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="402" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(402 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">TX0</text>
+<rect x="419" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="424" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(424 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">D22</text>
+<rect x="441" y="333" width="10" height="10" fill="#caa24a"/>
+<circle cx="446" cy="338" r="2" fill="#6b5420"/>
+<text transform="translate(446 326) rotate(-90)" dy="0.36em" text-anchor="start" font-size="9.6" fill="#a3b0bc">D23</text>
+<rect x="262" y="14" width="316" height="146" rx="6" fill="#1f6b45"/>
+<circle cx="276" cy="27" r="6" fill="#f5f2ea"/>
+<circle cx="564" cy="27" r="6" fill="#f5f2ea"/>
+<circle cx="276" cy="147" r="6" fill="#f5f2ea"/>
+<circle cx="564" cy="147" r="6" fill="#f5f2ea"/>
+<rect x="254" y="46" width="12" height="90" rx="1.5" fill="#22272d"/>
+<rect x="240" y="55.5" width="16" height="5" fill="#caa24a"/>
+<text x="260" y="60.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="274" y="62.6" font-size="13" font-weight="700" fill="#fff">GND</text>
+<rect x="240" y="77.5" width="16" height="5" fill="#caa24a"/>
+<text x="260" y="82.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="274" y="84.6" font-size="13" font-weight="700" fill="#fff">VCC</text>
+<rect x="240" y="99.5" width="16" height="5" fill="#caa24a"/>
+<text x="260" y="104.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="274" y="106.6" font-size="13" font-weight="700" fill="#fff">SDA</text>
+<rect x="240" y="121.5" width="16" height="5" fill="#caa24a"/>
+<text x="260" y="126.6" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="274" y="128.6" font-size="13" font-weight="700" fill="#fff">SCL</text>
+<rect x="312" y="30" width="254" height="114" rx="3" fill="#10203f"/>
+<rect x="320" y="40" width="238" height="94" fill="#2f63d6"/>
+<g fill="#e8f0ff" font-size="19">
+<text x="347" y="80" xml:space="preserve">TVF339G     B738</text>
+<text x="347" y="114" xml:space="preserve">11201m  25km  NO</text>
+</g>
+<text x="16" y="40" font-family="Avenir Next, sans-serif" font-size="16.5" font-weight="700" fill="#15212d">L’écran 16×2</text>
+<text x="16" y="57" font-family="Avenir Next, sans-serif" font-size="13.5" fill="#4a545e">vu de face</text>
+<g fill="none" stroke-linecap="round">
+<path d="M242 102 C204 102, 182 146, 182 205" stroke="#111" stroke-width="6.6"/>
+<path d="M242 102 C204 102, 182 146, 182 205" stroke="#1c7ed6" stroke-width="3.8"/>
+<path d="M242 124 C228 124, 226 158, 226 205" stroke="#111" stroke-width="6.6"/>
+<path d="M242 124 C228 124, 226 158, 226 205" stroke="#fab005" stroke-width="3.8"/>
+<path d="M242 58 C188 58, 160 112, 160 205" stroke="#111" stroke-width="6.6"/>
+<path d="M242 58 C188 58, 160 112, 160 205" stroke="#495057" stroke-width="3.8"/>
+<path d="M242 80 C176 80, 138 124, 138 205" stroke="#111" stroke-width="6.6"/>
+<path d="M242 80 C176 80, 138 124, 138 205" stroke="#e03131" stroke-width="3.8"/>
+</g>
+<g font-family="Avenir Next, sans-serif" font-size="12" font-weight="700" text-anchor="middle">
+<circle cx="166.5" cy="136.4" r="9" fill="#fff" stroke="#15212d" stroke-width="1.5"/>
+<text x="166.5" y="140.7" fill="#15212d">1</text>
+<circle cx="139.6" cy="177.5" r="9" fill="#fff" stroke="#15212d" stroke-width="1.5"/>
+<text x="139.6" y="181.8" fill="#15212d">2</text>
+<circle cx="184.6" cy="171.6" r="9" fill="#fff" stroke="#15212d" stroke-width="1.5"/>
+<text x="184.6" y="175.9" fill="#15212d">3</text>
+<circle cx="226.3" cy="178.5" r="9" fill="#fff" stroke="#15212d" stroke-width="1.5"/>
+<text x="226.3" y="182.8" fill="#15212d">4</text>
+</g>
+<circle cx="196" cy="462" r="84" fill="#eef3f7" stroke="#15212d" stroke-width="2"/>
+<circle cx="196" cy="462" r="27.2" fill="none" stroke="#b9c4ce" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="196" cy="462" r="54.4" fill="none" stroke="#b9c4ce" stroke-width="1.2" stroke-dasharray="3 3"/>
+<path d="M112 462 H280 M196 378 V546" stroke="#cdd6de" stroke-width="1.1"/>
+<text x="196.0" y="371.0" font-family="Avenir Next, sans-serif" font-size="13.5" font-weight="700" fill="#15212d" text-anchor="middle">N</text>
+<text x="196.0" y="563.0" font-family="Avenir Next, sans-serif" font-size="13.5" font-weight="700" fill="#15212d" text-anchor="middle">S</text>
+<text x="99.0" y="467.0" font-family="Avenir Next, sans-serif" font-size="13.5" font-weight="700" fill="#15212d" text-anchor="middle">O</text>
+<text x="293.0" y="467.0" font-family="Avenir Next, sans-serif" font-size="13.5" font-weight="700" fill="#15212d" text-anchor="middle">E</text>
+<g transform="translate(257.4 439.7) rotate(200) scale(0.85)"><path d="M0 -11 C1.8 -11 2 -8 2 -4 L11 3 V6 L2 3 V8 L5 11 V13 L0 11.5 L-5 13 V11 L-2 8 V3 L-11 6 V3 L-2 -4 C-2 -8 -1.8 -11 0 -11 Z" fill="#9aa7b3"/></g>
+<g transform="translate(220.2 528.5) rotate(330) scale(0.85)"><path d="M0 -11 C1.8 -11 2 -8 2 -4 L11 3 V6 L2 3 V8 L5 11 V13 L0 11.5 L-5 13 V11 L-2 8 V3 L-11 6 V3 L-2 -4 C-2 -8 -1.8 -11 0 -11 Z" fill="#9aa7b3"/></g>
+<g transform="translate(147.0 496.3) rotate(20) scale(0.85)"><path d="M0 -11 C1.8 -11 2 -8 2 -4 L11 3 V6 L2 3 V8 L5 11 V13 L0 11.5 L-5 13 V11 L-2 8 V3 L-11 6 V3 L-2 -4 C-2 -8 -1.8 -11 0 -11 Z" fill="#9aa7b3"/></g>
+<g transform="translate(163.9 429.9) rotate(140) scale(1.25)"><path d="M0 -11 C1.8 -11 2 -8 2 -4 L11 3 V6 L2 3 V8 L5 11 V13 L0 11.5 L-5 13 V11 L-2 8 V3 L-11 6 V3 L-2 -4 C-2 -8 -1.8 -11 0 -11 Z" fill="#e8611a"/></g>
+<circle cx="196" cy="462" r="4.5" fill="#15212d"/>
+<text x="205.0" y="479.0" font-family="Avenir Next, sans-serif" font-size="13" font-weight="700" fill="#15212d" text-anchor="start">Anse</text>
+<path d="M176.9 421.9 C223.9 389.9 270 400 322 412" stroke="#e8611a" stroke-width="1.8" fill="none" stroke-dasharray="4 3"/>
+<text x="330.0" y="417.0" font-family="Avenir Next, sans-serif" font-size="16.5" font-weight="700" fill="#15212d" text-anchor="start">25 km, NO</text>
+<text x="330.0" y="435.0" font-family="Avenir Next, sans-serif" font-size="13.5" font-weight="400" fill="#4a545e" text-anchor="start">l’avion de l’écran ci-dessus :</text>
+<text x="330.0" y="452.0" font-family="Avenir Next, sans-serif" font-size="13.5" font-weight="400" fill="#4a545e" text-anchor="start">regarde au nord-ouest</text>
+<text x="330.0" y="486.0" font-family="Avenir Next, sans-serif" font-size="14.5" font-weight="700" fill="#15212d" text-anchor="start">Le cercle : 46 km</text>
+<text x="330.0" y="503.0" font-family="Avenir Next, sans-serif" font-size="13.5" font-weight="400" fill="#4a545e" text-anchor="start">autour du centre d’Anse</text>
+</g></svg></div>
+    <div class="cables">        <h3>De l’écran à la carte</h3>
+        <ol>
+          <li><span class="pastille">1</span><span class="trait" style="--c:#495057"></span><span class="lien">GND<span class="fl">→</span>GND <em>à côté de VIN</em></span></li>
+          <li><span class="pastille">2</span><span class="trait" style="--c:#e03131"></span><span class="lien">VCC<span class="fl">→</span>VIN</span></li>
+          <li><span class="pastille">3</span><span class="trait" style="--c:#1c7ed6"></span><span class="lien">SDA<span class="fl">→</span>D13</span></li>
+          <li><span class="pastille">4</span><span class="trait" style="--c:#fab005"></span><span class="lien">SCL<span class="fl">→</span>D14</span></li>
+        </ol><div class="notes"><p><b>Le même branchement que l’écran de la fiche 01.</b> <b>Les broches de l’écran ne sont pas nommées :</b> au dos, un petit « 4 » marque la broche 4, SCL. En remontant : SDA, VCC, GND.</p><p><b>Comment lire l’écran :</b> en haut, l’indicatif du vol et le type d’avion (B738 pour un Boeing <span class="nowrap">737-800</span>, A320 pour un Airbus). En bas, l’altitude, la distance à la maison et la direction où regarder (NO : <span class="nowrap">nord-ouest</span>).</p><p><b>Les indicatifs :</b> AFR Air France, EZY et EJU easyJet, TVF Transavia, RYR Ryanair, DLH Lufthansa.</p><p><b>D’où viennent les données :</b> chaque avion émet sa position ; des passionnés la captent et la partagent sur <a href="https://adsb.fi">adsb.fi</a>, gratuit pour un usage personnel.</p></div></div>
+  </div>
+</section>
+<div class="deux">
+  <section><h2>Pas à pas</h2><ol class="etapes"><li><span>Branche l’écran avec les <b>4 câbles</b> du dessin, carte débranchée.</span></li><li><span>Ouvre <span class="mono">07-avions.ino</span> et écris en haut le nom et le mot de passe du <span class="nowrap">Wi-Fi</span>. Les bibliothèques sont celles de la fiche 01.</span></li><li><span>Branche la carte, choisis <b>ESP32 Dev Module</b> et son port, puis clique sur <b>Téléverser</b> (la flèche →).</span></li><li><span>L’écran montre l’avion le plus proche, puis les suivants, un toutes les 4 secondes. La liste se met à jour toutes les 30 secondes.</span></li><li><span>Pour suivre un autre endroit, change la latitude et la longitude dans l’adresse en haut du programme.</span></li></ol></section>
+  <section><h2>Il te faut</h2><ul class="cocher"><li><label><input type="checkbox"> <span>La carte <b>ESP32</b></span></label></li><li><label><input type="checkbox"> <span>L’<b>écran 16×2</b></span></label></li><li><label><input type="checkbox"> <span>4 câbles <b><span class="nowrap">femelle-femelle</span></b></span></label></li><li><label><input type="checkbox"> <span>Un câble <b><span class="nowrap">USB-C</span></b> <em>de données</em></span></label></li><li><label><input type="checkbox"> <span>Le nom et le mot de passe du <b class="nowrap"><span class="nowrap">Wi-Fi</span></b></span></label></li></ul></section>
+</div>
+<section><h2>Si ça bloque</h2><ul class="depannage"><li><b>« Ciel vide » :</b> la nuit, peu d’avions passent. En journée, il y en a presque toujours <span class="nowrap">quelques-uns</span>.</li><li><b>L’écran reste sur « <span class="nowrap">Wi-Fi</span>... » :</b> vérifie le nom et le mot de passe ; la carte ne voit que le 2,4 GHz.</li><li><b>« sol » ou « ? » à la place de l’altitude :</b> l’avion roule sur un aéroport proche, ou il ne la transmet pas.</li><li><b>« Pas de reseau » :</b> la box ou Internet ne répond plus ; la carte réessaie toute seule.</li><li><b>Écran allumé mais sans texte :</b> SDA et SCL sont <span class="nowrap">peut-être</span> inversés (le « 4 » au dos, c’est SCL).</li></ul></section>
+<section class="ia">
+  <h2>Demander à une IA</h2>
+  <p>Ce bouton copie toute la fiche (matériel, câblage, étapes, programme). <span class="nowrap">Colle-la</span> dans Claude ou une autre IA, puis pose ta question.</p>
+  <p class="boutons"><button type="button" class="bouton second" data-copie="ia">Copier la fiche pour une IA</button></p>
+  <template id="contexte">Je monte « Les avions d&#x27;Anse », la fiche 07 d&#x27;un kit pour débuter avec l&#x27;ESP32.
+Qui passe là-haut ? Les avions autour de la maison, en direct.
+
+Ma carte : ESP32 DevKit V1 à 30 broches (ESP32 Dev Module dans Arduino IDE), en USB-C.
+Ses entrées ne supportent que 3,3 V. Elle ne voit que le Wi-Fi 2,4 GHz.
+
+Matériel :
+  - La carte ESP32
+  - L&#x27;écran 16×2
+  - 4 câbles femelle-femelle
+  - Un câble USB-C de données
+  - Le nom et le mot de passe du Wi-Fi
+
+Câblage (départ -&gt; arrivée) :
+  1. écran GND -&gt; carte GND (la GND à côté de VIN), câble noir
+  2. écran VCC -&gt; carte VIN, câble rouge
+  3. écran SDA -&gt; carte D13, câble bleu
+  4. écran SCL -&gt; carte D14, câble jaune
+
+Étapes de la fiche :
+  1. Branche l&#x27;écran avec les 4 câbles du dessin, carte débranchée.
+  2. Ouvre 07-avions.ino et écris en haut le nom et le mot de passe du Wi-Fi. Les bibliothèques sont celles de la fiche 01.
+  3. Branche la carte, choisis ESP32 Dev Module et son port, puis clique sur Téléverser (la flèche →).
+  4. L&#x27;écran montre l&#x27;avion le plus proche, puis les suivants, un toutes les 4 secondes. La liste se met à jour toutes les 30 secondes.
+  5. Pour suivre un autre endroit, change la latitude et la longitude dans l&#x27;adresse en haut du programme.
+
+Aide-moi en français, une étape à la fois. Si tu changes une broche du programme, dis-moi quel câble déplacer.</template>
+</section>
+<section><h2>Liens utiles</h2><ul class="liens"><li><a href="https://adsb.fi">adsb.fi</a> <span>la carte des avions, en direct</span></li><li><a href="https://github.com/johnrickman/LiquidCrystal_I2C">LiquidCrystal I2C</a> <span>la bibliothèque de l’écran</span></li><li><a href="https://arduinojson.org">ArduinoJson</a> <span>lire les réponses d’Internet</span></li></ul></section>
+<nav class="suite" aria-label="Fiches voisines"><a href="/06">← Fiche 06</a><a href="/08">Fiche 08 →</a></nav>
+</main>
+<footer class="pied">
+  <p><a href="/">Toutes les fiches</a><a href="https://github.com/lelabodeseb/lelabodeseb.github.io">Le dépôt sur GitHub</a><a href="https://github.com/lelabodeseb/lelabodeseb.github.io/archive/refs/heads/main.zip">Tout télécharger</a></p>
+  <p>Le Labo de Seb · Noël 2026</p>
+</footer>
+<script src="/site/page.js" defer></script>
+</body>
+</html>
