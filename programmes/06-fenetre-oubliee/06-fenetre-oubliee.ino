@@ -85,7 +85,7 @@ void setup() {
   ligne(0, "Fenetre oubliee");
   ligne(1, "Wi-Fi...");
   WiFi.begin(WIFI_NOM, WIFI_MDP);
-  while (WiFi.status() != WL_CONNECTED) delay(300);
+  while (WiFi.status() != WL_CONNECTED) { garderWifi(); delay(300); }
   ligne(1, "Je me cale...");
 }
 

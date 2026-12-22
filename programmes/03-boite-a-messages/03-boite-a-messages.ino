@@ -130,7 +130,7 @@ void setup() {
   ecran.setCursor(0, 1);
   ecran.print("Wi-Fi...");
   WiFi.begin(WIFI_NOM, WIFI_MDP);
-  while (WiFi.status() != WL_CONNECTED) delay(300);
+  while (WiFi.status() != WL_CONNECTED) { garderWifi(); delay(300); }
   configTzTime("CET-1CEST,M3.5.0,M10.5.0/3", "pool.ntp.org");
   ecran.clear();
   releve();                                 // le dernier message, s'il a moins de 12 h

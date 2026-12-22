@@ -279,7 +279,7 @@
   </div>
 </section>
 <div class="deux">
-  <section><h2>Pas à pas</h2><ol class="etapes"><li><span>Sous le détecteur, tourne les <b>deux vis orange</b> à fond dans le sens inverse des aiguilles d’une montre (durée la plus courte, portée 3 m). Ne touche pas au cavalier jaune.</span></li><li><span>Carte débranchée, pose les <b>8 câbles</b> du dessin.</span></li><li><span>Ouvre <span class="mono">04-un-deux-trois-soleil.ino</span> et <span class="nowrap">téléverse-le</span> (<b>ESP32 Dev Module</b>). Rien à remplir, pas de <span class="nowrap">Wi-Fi</span>.</span></li><li><span>Une minute de mise en route : ne bouge pas devant le détecteur.</span></li><li><span>Pose la carte au bout de la pièce, détecteur tourné vers les joueurs alignés au départ, et appuie sur <b>BOOT</b>.</span></li><li><span>À « 1, 2, 3 », on avance ; à <b>« SOLEIL ! »</b>, on se fige. Le premier qui atteint la carte appuie sur <b>BOOT</b> : gagné.</span></li></ol></section>
+  <section><h2>Pas à pas</h2><ol class="etapes"><li><span>Sous le détecteur, tourne les <b>deux vis orange</b> à fond dans le sens inverse des aiguilles (durée la plus courte, portée 3 m), sans toucher au cavalier jaune.</span></li><li><span>Carte débranchée, pose les <b>8 câbles</b> du dessin.</span></li><li><span>Ouvre <span class="mono">04-un-deux-trois-soleil.ino</span> et <span class="nowrap">téléverse-le</span>. Rien à remplir.</span></li><li><span>Une minute de mise en route : ne bouge pas devant le détecteur.</span></li><li><span>Pose la carte au bout de la pièce, détecteur tourné vers les joueurs alignés au départ, et appuie sur <b>BOOT</b>.</span></li><li><span>À « 1, 2, 3 », on avance ; à <b>« SOLEIL ! »</b>, on se fige : le détecteur juge pendant <b>« Surveillance »</b>. Le premier qui atteint la carte appuie sur <b>BOOT</b> pendant « 1, 2, 3 » : gagné.</span></li></ol></section>
   <section><h2>Il te faut</h2><ul class="cocher"><li><label><input type="checkbox"> <span>La carte <b>ESP32</b></span></label></li><li><label><input type="checkbox"> <span>L’<b>écran 16×2</b></span></label></li><li><label><input type="checkbox"> <span>Le <b>détecteur de mouvement</b> <span class="nowrap">HC-SR501</span></span></label></li><li><label><input type="checkbox"> <span>La petite <b>plaque d’essai</b></span></label></li><li><label><input type="checkbox"> <span>3 câbles <b><span class="nowrap">mâle-femelle</span></b> et 5&nbsp;<b><span class="nowrap">femelle-femelle</span></b></span></label></li><li><label><input type="checkbox"> <span>Un câble <b><span class="nowrap">USB-C</span></b> <em>de données</em>, un <b>chargeur</b></span></label></li></ul></section>
 </div>
 <section><h2>Si ça bloque</h2><ul class="depannage"><li><b>Perdu à chaque fois :</b> les deux vis bien à fond dans le sens inverse des aiguilles ; loin des radiateurs et des fenêtres.</li><li><b>Jamais perdu :</b> vérifie les câbles 3 et 8, et rapproche le départ, il voit à 3 m environ.</li><li><b>Écran éteint :</b> les câbles 1, 2 et 3 doivent être dans la même bande +.</li><li><b>Il voit mal qui fonce droit sur lui :</b> normal, il sent mieux les mouvements de côté. <span class="nowrap">Mets-le</span> en biais.</li></ul></section>
@@ -312,12 +312,12 @@ Câblage (départ -&gt; arrivée) :
   8. détecteur HC-SR501 OUT -&gt; carte D4, câble vert
 
 Étapes de la fiche :
-  1. Sous le détecteur, tourne les deux vis orange à fond dans le sens inverse des aiguilles d&#x27;une montre (durée la plus courte, portée 3 m). Ne touche pas au cavalier jaune.
+  1. Sous le détecteur, tourne les deux vis orange à fond dans le sens inverse des aiguilles (durée la plus courte, portée 3 m), sans toucher au cavalier jaune.
   2. Carte débranchée, pose les 8 câbles du dessin.
-  3. Ouvre 04-un-deux-trois-soleil.ino et téléverse-le (ESP32 Dev Module). Rien à remplir, pas de Wi-Fi.
+  3. Ouvre 04-un-deux-trois-soleil.ino et téléverse-le. Rien à remplir.
   4. Une minute de mise en route : ne bouge pas devant le détecteur.
   5. Pose la carte au bout de la pièce, détecteur tourné vers les joueurs alignés au départ, et appuie sur BOOT.
-  6. À « 1, 2, 3 », on avance ; à « SOLEIL ! », on se fige. Le premier qui atteint la carte appuie sur BOOT : gagné.
+  6. À « 1, 2, 3 », on avance ; à « SOLEIL ! », on se fige : le détecteur juge pendant « Surveillance ». Le premier qui atteint la carte appuie sur BOOT pendant « 1, 2, 3 » : gagné.
 
 Aide-moi en français, une étape à la fois. Si tu changes une broche du programme, dis-moi quel câble déplacer.</template>
 </section>

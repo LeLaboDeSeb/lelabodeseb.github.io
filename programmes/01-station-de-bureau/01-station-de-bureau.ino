@@ -46,6 +46,15 @@ const char DEGRE = (char)223;          // le signe ° dans l'alphabet de l'écra
 float dehors = NAN;                    // la température à Anse, mise à jour toutes les 10 minutes
 unsigned long derniereMeteo = 0;
 
+// Si le Wi-Fi manque ou que la box redémarre, la carte retente toutes les 30 secondes.
+unsigned long dernierEssaiWifi = 0;
+void garderWifi() {
+  if (WiFi.status() != WL_CONNECTED && millis() - dernierEssaiWifi > 30000) {
+    dernierEssaiWifi = millis();
+    WiFi.reconnect();
+  }
+}
+
 void litMeteo() {
   WiFiClientSecure client;
   client.setInsecure();                // pas de vérification du certificat : suffisant pour la météo
@@ -81,6 +90,7 @@ void setup() {
   ecran.print("Wi-Fi...");
   WiFi.begin(WIFI_NOM, WIFI_MDP);
   while (WiFi.status() != WL_CONNECTED) {
+    garderWifi();
     delay(300);
   }
 
@@ -92,7 +102,10 @@ void setup() {
 }
 
 void loop() {
-  if (millis() - derniereMeteo > 10UL * 60 * 1000) {
+  garderWifi();
+  // La météo toutes les 10 minutes, ou toutes les 30 secondes tant qu'elle n'est pas arrivée.
+  unsigned long attente = isnan(dehors) ? 30UL * 1000 : 10UL * 60 * 1000;
+  if (millis() - derniereMeteo > attente) {
     litMeteo();
     derniereMeteo = millis();
   }

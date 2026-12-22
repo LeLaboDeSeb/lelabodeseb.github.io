@@ -60,6 +60,7 @@ void setup() {
   pinMode(LUMIERE, OUTPUT);
   WiFi.begin(WIFI_NOM, WIFI_MDP);
   while (WiFi.status() != WL_CONNECTED) {
+    garderWifi();
     clignote(1, 150);                  // clignote vite tant que le Wi-Fi n'est pas là
   }
   digitalWrite(LUMIERE, HIGH);         // allumée en continu : prête

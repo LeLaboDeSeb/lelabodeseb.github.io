@@ -24,7 +24,7 @@
   <div class="titres">
     <h1>Avant de commencer</h1>
     <p class="chapo">La carte, l’ordinateur, et comment un programme passe de l’un à l’autre.</p>
-    <ul class="reperes"><li>Une fois pour toutes</li><li>20 minutes</li><li>À lire avant les autres fiches</li></ul>
+    <ul class="reperes"><li>Une fois pour toutes</li><li>1 heure</li><li>À lire en premier</li></ul>
   </div>
 </header>
 <main>
@@ -89,8 +89,8 @@
     <div>
       <h2>Installer une fois pour toutes</h2>
       <ol class="etapes">
-        <li><span>Télécharge <b>Arduino IDE</b> sur <a href="https://www.arduino.cc/en/software">arduino.cc</a>, gratuit. En anglais ? <b>File</b>, <b>Preferences</b>, <b>Language</b> : Français.</span></li>
-        <li><span>Dans le <b>gestionnaire de cartes</b> (l’icône de carte, à gauche), cherche « esp32 » et installe <b>esp32</b> d’Espressif Systems.</span></li>
+        <li><span>Télécharge <b>Arduino IDE</b> sur <a href="https://www.arduino.cc/en/software">arduino.cc</a>, gratuit. En anglais ? <b>File</b> (sur Mac, <b>Arduino IDE</b>), <b>Preferences</b>, <b>Language</b> : Français.</span></li>
+        <li><span>Dans le <b>gestionnaire de cartes</b> (l’icône de carte), installe <b>esp32</b> d’Espressif Systems. C’est long : 2 Go à télécharger, 10 Go libres.</span></li>
         <li><span>Dans le <b>gestionnaire de bibliothèques</b> (l’icône de livres), installe <b>LiquidCrystal I2C</b> (Frank de Brabander), <b>DHT sensor library</b> (Adafruit), <b>ArduinoJson</b> et <b>Adafruit NeoPixel</b>, avec ce qu’il propose en plus.</span></li>
         <li><span>Branche la carte avec un câble <span class="nowrap">USB-C</span> <b>qui transporte les données</b>. Pas de port dans <b>Outils</b> ? Pilote <b>CP210x</b> (<a href="https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers">silabs.com</a>).</span></li>
       </ol>
@@ -111,9 +111,9 @@
       <ol class="etapes">
         <li><span><b>Fichier</b>, <b>Ouvrir</b> : choisis le fichier <span class="mono">.ino</span> de la fiche.</span></li>
         <li><span><b>Outils</b>, <b>Carte</b> : <b>ESP32 Dev Module</b>. <b>Outils</b>, <b>Port</b> : celui qui apparaît quand la carte est branchée.</span></li>
-        <li><span>Remplis les lignes « À remplir », puis clique sur <b>Téléverser</b> (la flèche →).</span></li>
+        <li><span>Remplis les lignes « À remplir », puis <b>Téléverser</b> (la flèche →).</span></li>
         <li><span>« Connecting… » qui dure : garde <b>BOOT</b> enfoncé pendant ce temps.</span></li>
-        <li><span>« Téléversement terminé » : la carte redémarre et lance le programme.</span></li>
+        <li><span>« Téléversement fait » : la carte lance le programme.</span></li>
       </ol>
     </div>
     <div>

@@ -15,9 +15,9 @@
     Colonne du fil rouge (+5V) -> VIN     Colonne du fil blanc (GND) -> GND (voisine de VIN)
     Colonne du fil vert (DIN)  -> D13     (3 câbles mâle-femelle)
 
-  Le ruban en cercle, un seul tour, LED vers l'extérieur, autour d'un rond de 32 cm de diamètre
-  (carton épais ou bois) : un mètre de ruban en fait juste le tour. Plus petit, le ruban se
-  chevauche et l'heure est fausse. L'entrée (LED 0) en haut, les flèches dans le sens des
+  Le ruban en cercle, un seul tour, LED vers l'extérieur, collé sur la tranche d'un rond de
+  32 cm de diamètre et d'au moins 1 cm d'épaisseur : un mètre de ruban en fait juste le tour.
+  Plus petit, le ruban se chevauche et l'heure est fausse. L'entrée (LED 0) en haut, les flèches dans le sens des
   aiguilles d'une montre.
   Ce programme remplace WLED sur la carte.
 
@@ -61,6 +61,7 @@ void setup() {
   configTzTime("CET-1CEST,M3.5.0,M10.5.0/3", "pool.ntp.org");
   struct tm t;
   while (!getLocalTime(&t, 100)) {          // la première LED clignote en rouge en attendant l'heure
+    garderWifi();
     ruban.setPixelColor(0, ruban.Color(255, 0, 0)); ruban.show(); delay(400);
     ruban.setPixelColor(0, 0);                     ruban.show(); delay(400);
   }

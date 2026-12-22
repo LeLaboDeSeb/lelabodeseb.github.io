@@ -103,7 +103,7 @@ bool releve() {
 
 void affiche() {
   char l1[17], l2[17];
-  if (echecs >= 2) {
+  if (echecs >= 2 || (echecs && nbAvions == 0)) {
     snprintf(l1, sizeof l1, "%-16s", "Pas de reseau");
     snprintf(l2, sizeof l2, "%-16s", "je reessaie...");
   } else if (nbAvions == 0) {
@@ -129,7 +129,7 @@ void setup() {
   ecran.setCursor(0, 1);
   ecran.print("Wi-Fi...");
   WiFi.begin(WIFI_NOM, WIFI_MDP);
-  while (WiFi.status() != WL_CONNECTED) delay(300);
+  while (WiFi.status() != WL_CONNECTED) { garderWifi(); delay(300); }
 }
 
 void loop() {

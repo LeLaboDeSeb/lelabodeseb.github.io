@@ -5,7 +5,7 @@
   La carte est le meneur de jeu : pendant « 1, 2, 3... », les joueurs avancent vers
   elle ; à « SOLEIL ! », plus personne ne bouge. Le détecteur de mouvement surveille :
   s'il voit bouger, c'est perdu, tout le monde retourne au départ. Le premier qui
-  atteint la carte appuie sur BOOT : gagné.
+  atteint la carte appuie sur BOOT pendant « 1, 2, 3... » : gagné.
 
   Branchements (8 câbles) :
     VIN          -> bande + de la plaque d'essai (câble mâle-femelle)
@@ -100,15 +100,13 @@ void loop() {
     affiche("1, 2, 3...", l);
     if (attend(random(3000, 7000))) { gagne(); return; }
 
-    // SOLEIL : on se fige. Le détecteur a besoin de quelques secondes pour se calmer.
+    // SOLEIL : on se fige, et BOOT ne répond plus. Le détecteur a besoin de quelques secondes
+    // pour se calmer : il juge ensuite, pendant « Surveillance ».
     affiche("   SOLEIL !", "Plus un geste");
     unsigned long debut = millis();
-    while (mouvement() && millis() - debut < 12000) {
-      if (appui()) { gagne(); return; }
-      delay(20);
-    }
+    while (mouvement() && millis() - debut < 12000) delay(20);
     if (mouvement()) { perdu("Retour au depart"); continue; }
-    if (attend(3000)) { gagne(); return; }   // temps mort du détecteur après un mouvement
+    delay(3000);                             // temps mort du détecteur après un mouvement
 
     // Quatre secondes sous surveillance : le moindre mouvement, et c'est perdu.
     bool bouge = false;
