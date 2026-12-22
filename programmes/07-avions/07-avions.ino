@@ -134,7 +134,8 @@ void setup() {
 
 void loop() {
   garderWifi();
-  if (premier || millis() - dernierReleve > 30000) {   // nouvelles positions toutes les 30 s
+  // Nouvelles positions toutes les 30 secondes, ou nouvel essai au bout de 10 après un raté.
+  if (premier || millis() - dernierReleve > (echecs ? 10000UL : 30000UL)) {
     premier = false;
     dernierReleve = millis();
     if (releve()) { montre = 0; echecs = 0; }

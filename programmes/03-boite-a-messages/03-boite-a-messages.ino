@@ -135,6 +135,7 @@ void setup() {
   ecran.clear();
   releve();                                 // le dernier message, s'il a moins de 12 h
   affiche();
+  delay(2000);
 }
 
 void loop() {
@@ -148,6 +149,8 @@ void loop() {
         ecran.backlight();   delay(250);
       }
       ecran.clear();
+      affiche();
+      delay(2000);                          // le temps de lire le début avant qu'il défile
     }
   }
   if (millis() - dernierDefilement > 350) {
