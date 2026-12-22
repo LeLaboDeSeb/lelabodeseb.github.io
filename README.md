@@ -60,8 +60,9 @@ du Wi-Fi ou un nom de sujet ntfy dedans.
 
 ## État des programmes
 
-Compilés avec le paquet esp32 4.0.0, ils démarrent sur la carte sans planter. Ils n'ont pas
-encore été essayés avec les pièces branchées : si quelque chose cloche, c'est le moment de
-chercher, de corriger, et de le noter ici.
+Compilés avec les versions 3.3.12 et 4.0.0 du paquet esp32, ils démarrent sur la carte sans
+planter et marchent dans un simulateur, avec Internet. Ils n'ont pas encore été essayés avec les
+vraies pièces : si quelque chose cloche, c'est le moment de chercher, de corriger, et de le noter
+ici.
 
 Licence MIT.
