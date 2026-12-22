@@ -7,7 +7,7 @@ montages à faire à la maison. Les programmes sont ici, commentés en français
 
 **Le site : [lelabodeseb.github.io](https://lelabodeseb.github.io)**. Le numéro de la fiche se
 met au bout de l'adresse, par exemple [/09](https://lelabodeseb.github.io/09).
-**Première fois ?** Commence par la [fiche 00](https://lelabodeseb.github.io/00).
+**Première fois ?** Commence par la [fiche 00](https://lelabodeseb.github.io/00).
 
 <table>
   <tr>
@@ -27,7 +27,7 @@ met au bout de l'adresse, par exemple [/09](https://lelabodeseb.github.io/09).
   </tr>
 </table>
 
-Et après ? [Six pistes](https://lelabodeseb.github.io/10), puis la
+Et après ? [Six pistes](https://lelabodeseb.github.io/10), puis la
 [fiche 11](https://lelabodeseb.github.io/11), à inventer.
 
 ## Ce qu'il y a ici
