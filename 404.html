@@ -19,12 +19,12 @@
 </head>
 <body class="fiche">
 <header class="entete"><a class="marque" href="/">Le Labo de Seb</a><div class="numero">?</div>
-  <div class="titres"><h1>Cette page n’existe pas</h1><p class="chapo">Le numéro de la fiche se met au bout de l’adresse, de 00 à 11.</p></div></header>
+  <div class="titres"><h1>Cette page n’existe pas</h1><p class="chapo">Le numéro de la fiche se met au bout de l’adresse, de 00 à 12.</p></div></header>
 <main><p class="boutons"><a class="bouton" href="/">Voir toutes les fiches</a></p></main>
 <script>
 // /9, /09/, /fiche-09 ou /09.htm : on retrouve la fiche.
 const n = location.pathname.match(/^\D*(\d{1,2})\D*$/);
-if (n && +n[1] <= 11) { const cible = "/" + n[1].padStart(2, "0"); if (location.pathname !== cible) location.replace(cible); }
+if (n && +n[1] <= 12) { const cible = "/" + n[1].padStart(2, "0"); if (location.pathname !== cible) location.replace(cible); }
 </script>
 <footer class="pied">
   <p><a href="/">Toutes les fiches</a><a href="https://github.com/lelabodeseb/lelabodeseb.github.io">Le dépôt sur GitHub</a><a href="https://github.com/lelabodeseb/lelabodeseb.github.io/archive/refs/heads/main.zip">Tout télécharger</a></p>

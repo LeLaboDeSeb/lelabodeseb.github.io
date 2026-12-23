@@ -30,13 +30,16 @@ met au bout de l'adresse, par exemple [/09](https://lelabodeseb.github.io/09).
 Et après ? [Six pistes](https://lelabodeseb.github.io/10), puis la
 [fiche 11](https://lelabodeseb.github.io/11), à inventer.
 
+En plus, en ligne seulement : [le dino](https://lelabodeseb.github.io/12), le jeu de Chrome quand
+Internet est coupé, sur l'écran de la carte.
+
 ## Ce qu'il y a ici
 
 | Où | Quoi |
 |---|---|
 | `programmes/` | un dossier par fiche, à ouvrir dans Arduino IDE, commenté en français |
 | `mises-a-jour.json` | ce qui a changé depuis l'impression des fiches, affiché en haut de chaque page |
-| `00.html` à `11.html` | les pages du site |
+| `00.html` à `12.html` | les pages du site |
 | `site/` | les couleurs, la mise en page, les images et le petit script des pages |
 
 ## Changer quelque chose
