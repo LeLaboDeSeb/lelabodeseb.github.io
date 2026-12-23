@@ -68,4 +68,6 @@ planter et marchent dans un simulateur, avec Internet. Ils n'ont pas encore ét�
 vraies pièces : si quelque chose cloche, c'est le moment de chercher, de corriger, et de le noter
 ici.
 
+Le dino (12) a été essayé dans le simulateur, pas encore sur une carte.
+
 Licence MIT.
