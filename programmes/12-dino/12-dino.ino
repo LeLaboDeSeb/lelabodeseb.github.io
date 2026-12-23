@@ -22,7 +22,7 @@
 
 // Les réglages du jeu. Change un nombre, téléverse, regarde ce que ça fait.
 const int PAS_LENT = 200;       // au départ, le décor avance d'une case toutes les 200 ms
-const int PAS_RAPIDE = 100;     // et au plus vite, toutes les 100 ms
+const int PAS_RAPIDE = 110;     // et au plus vite, toutes les 110 ms
 const int DOUBLES = 60;         // à partir de ce score, des cactus vont par deux
 const int OISEAUX = 120;        // et à partir de celui-ci, il y a des oiseaux
 const int ECART_MIN = 6;        // un obstacle toutes les 6 cases au plus serré...
@@ -105,6 +105,8 @@ int partie() {
   bool veutSauter = false, enfonce = false;
 
   for (int score = 0; ; score++) {
+    unsigned long debut = millis();       // écrire sur l'écran prend du temps : on le compte aussi
+
     // Le décor avance d'une case vers la gauche.
     memmove(ciel, ciel + 1, 15); ciel[15] = ' ';
     memmove(sol, sol + 1, 15);   sol[15] = ' ';
@@ -152,7 +154,6 @@ int partie() {
 
     // On attend la case suivante, de moins en moins longtemps, en surveillant BOOT.
     int pas = max(PAS_RAPIDE, PAS_LENT - score / 3);
-    unsigned long debut = millis();
     while (millis() - debut < (unsigned long)pas) {
       bool maintenant = appui();
       if (maintenant && !enfonce && (saut == 0 || saut == 4)) veutSauter = true;
